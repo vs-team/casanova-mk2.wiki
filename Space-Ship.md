@@ -15,8 +15,10 @@ You can play the demo at this [link](http://med.hro.nl/abbam/SpaceShip/tmp.html)
 * **X**:Forward Boost
 
 ## Code 
-Here you could follow the codes written in Casanova with comments assigned to them.
-### World
+In this section you could follow the codes written in Casanova with comments assigned to them.
+
+
+**World**  
 Here you have the entry to the world,  
 the making of a ship and the particlesystem
 ```C++
@@ -43,10 +45,12 @@ worldEntity World =
     }
 }
 ```
-### Ship
-Here you have the ship,  
-the ship contains 2 engine * FrontEngine  
-                           * SideEngine  
+
+
+**Ship**  
+ Here you have the ship which contains 2 engine:  
+1. FrontEngine  
+2. SideEngine  
 which will be assigned to the ship along with applied rules.
 
 ```C++
