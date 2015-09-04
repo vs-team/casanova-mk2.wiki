@@ -2,8 +2,7 @@ INTRODUCTION
 
 LIST OF GAMES:
 DONE
-Space Ship
-
+[Space Ship](https://github.com/vs-team/casanova-mk2/wiki/Space-Ship)
 
 NOT DONE
 Bouncing Ball
