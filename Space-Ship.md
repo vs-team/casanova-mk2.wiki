@@ -11,17 +11,16 @@ Right         :D
 Forward Boost :X
 
 ## Code
+worldEntity World = {
 
-'worldEntity World = {
-
-// Field-name : Type that will be assigned
+// Fieldname : Type that will be assigned
   Ship : Ship
   UnityParticleSystem : UnityParticleSystem
 
 // The ParticleSystem speed  is based on the VelocityFactor of the frontEngine
   rule UnityParticleSystem.Speed =
     
-// If the ship is not moving the particle speed remains 10 
+// If the ship isn't moving the particle speed remains 10 
     if Ship.FrontEngine.VelocityFactor.z = 0 then yield 10.0f
 // other wise it will increase according to the ship velocity
     else yield 1000.0f * Ship.FrontEngine.VelocityFactor.z
@@ -29,10 +28,10 @@ Forward Boost :X
 // World constructor
   Create() =
     {
-      // Makes ship accessible to be used through Casanova 
+      // Makes ship accesible to be used through Casanova 
       Ship = new Ship()
 
       //Search for existing Particlesystem in Unity
       UnityParticleSystem = UnityParticleSystem.Find()
     }
-}'
+}
