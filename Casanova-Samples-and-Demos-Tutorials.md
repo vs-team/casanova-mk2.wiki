@@ -1,14 +1,15 @@
-INTRODUCTION
+# INTRODUCTION
 
-LIST OF GAMES:
+# LIST OF GAMES:
 
-DONE
+## DONE
 
 [Space Ship](https://github.com/vs-team/casanova-mk2/wiki/Space-Ship)
 
 
-NOT DONE
 
+
+## NOT DONE
 Bouncing Ball
 
 Snow Flake
