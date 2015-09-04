@@ -20,7 +20,7 @@ In this section you could follow the codes written in Casanova with comments ass
 
 **World**  
 Here you have the entry to the world,  
-the making of a ship and the particlesystem
+it contains a ship and a starfield(Unity Particle system)
 ```C++
 worldEntity World = 
 {
@@ -48,10 +48,10 @@ worldEntity World =
 
 
 **Ship**  
- Here you have the ship which contains 2 engine:  
+ Here you have the ship which contains 2 engines:  
 1. FrontEngine  
 2. SideEngine  
-which will be assigned to the ship along with applied rules.
+Which will be assigned to the ship along with applied rules.
 
 ```C++
 entity Ship =
@@ -94,4 +94,12 @@ entity Ship =
                                   (KeyCode.D, (-20.0f, new Vector3(1.0f, 0.0f, 0.0f)))])        
       }
   }
+```
+
+**Engine**  
+ Here you have the engine which contains the controllers, option of keys you can press,  
+the speed and the Max degree that the ship will point towards when moving.
+
+```C++
+
 ```
