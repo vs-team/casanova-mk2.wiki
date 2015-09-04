@@ -1,19 +1,22 @@
 # Intro
 In this sample you would find a Space ship which could be controlled using keys to move through out the space.
-While moving space will move along with you. 
+While moving through out the universe the environment would also move along with you. 
+
+The controls for the ships and the code are listed in the sections below and have fun!
+
+## Run-able version
+You can add the demo at this [link](http://med.hro.nl/abbam/SpaceShip/tmp.html).
 
 ## Controls 
-The controls are listed below:
+* **W**:Forward
 
-Forward       :W
+* **S**:Backward
 
-Backward      :S
+* **A**:Left
 
-Left          :A
+* **D**:Right
 
-Right         :D
-
-Forward Boost :X
+* **X**:Forward Boost
 
 ## Code
 ### World
