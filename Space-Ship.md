@@ -11,7 +11,9 @@ Right         :D
 Forward Boost :X
 
 ## Code
-`worldEntity World = {
+World
+`
+worldEntity World = {
 
 // Fieldname : Type that will be assigned
   Ship : Ship
@@ -35,8 +37,10 @@ Forward Boost :X
       UnityParticleSystem = UnityParticleSystem.Find()
     }
 }
+`
 
-// New Entity Ship
+Entity ship
+`
 entity Ship =
   {
 
