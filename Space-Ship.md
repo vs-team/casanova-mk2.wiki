@@ -11,13 +11,7 @@ Right         :D
 Forward Boost :X
 
 ## Code
-`module Game
-
-open "UnityEngine.dll"
-open UnityEngine
-
-
-worldEntity World = {
+`worldEntity World = {
 
 // Fieldname : Type that will be assigned
   Ship : Ship
