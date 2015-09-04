@@ -1,7 +1,8 @@
 # INTRODUCTION
+Text here
 
 # LIST OF GAMES:
-Introduction
+Text here
 ## DONE
 
 [Space Ship](https://github.com/vs-team/casanova-mk2/wiki/Space-Ship)
