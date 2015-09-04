@@ -19,8 +19,7 @@ In this section you could follow the codes written in Casanova with comments ass
 
 
 **World**  
-Here you have the entry to the world,  
-it contains a ship and a starfield(Unity Particle system)
+The World entity is the entry point of our game. It contains a ship and the star field (UnityParticleSystem).
 ```C++
 worldEntity World = 
 {
@@ -48,10 +47,11 @@ worldEntity World =
 
 
 **Ship**  
- Here you have the ship which contains 2 engines:  
-1. FrontEngine  
-2. SideEngine  
-Which will be assigned to the ship along with applied rules.
+ Here we have the ship which contains 2 engines:  
+*  FrontEngine  
+*  SideEngine
+  
+And the rules that update the position and the rotation of the ship. Rotation and position depend on the stage of the ship engines.
 
 ```C++
 entity Ship =
@@ -97,8 +97,13 @@ entity Ship =
 ```
 
 **Engine**  
-Here you have the engine which contains the controllers, option of keys you can press,  
-the speed and the Max degree that the ship will point towards when moving will be assigned to each key used in the controller.
+Here we define the engine as a collection of:
+* controllers, 
+* an option of keys you can press,  
+* the velocity, and 
+* the maximum rotation degree.
+
+And the rules that control the state of the engine.
 
 ```C++
 //Entity Engine
