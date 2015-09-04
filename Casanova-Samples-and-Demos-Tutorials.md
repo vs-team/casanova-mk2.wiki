@@ -1,6 +1,5 @@
 # INTRODUCTION
-Text here
-
+Here you will find editing samples and demos of games made with Casanova.
 # LIST OF GAMES:
 Text here
 ## DONE
