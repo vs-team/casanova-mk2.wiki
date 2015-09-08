@@ -1,7 +1,7 @@
 # INTRODUCTION
 Here you will find editing samples and demos of games made with Casanova.
 # LIST OF GAMES:
-Text here
+Here below is a list of all the games that's done and as well the ones that's still under development.
 ## DONE
 
 [Space Ship](https://github.com/vs-team/casanova-mk2/wiki/Space-Ship)
