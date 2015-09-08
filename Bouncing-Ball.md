@@ -13,6 +13,8 @@ The controls for shooting a bouncing ball, moving the camera and camera pointer 
 * **S**:Backward  
 * **A**:Left  
 * **D**:Right  
+* **E**:Up
+* **Q**:Down
 * **Mouse**:Pointer
 
 
@@ -90,6 +92,16 @@ entity MainCamera =
         wait Input.GetKey(KeyCode.S)
         yield Position + Backward * dt * MaxVelocity
 
+      //rule for moving up with the camera. We keep moving to the up as long as key E is pressed.
+      rule Position =
+        wait Input.GetKey(KeyCode.E)
+        yield Position + Up * dt * MaxVelocity
+
+      //rule for moving down with the camera. We keep moving to the down as long as key Q is pressed.
+      rule Position =
+        wait Input.GetKey(KeyCode.Q)
+        yield Position + Down * dt * MaxVelocity
+
 
       //Rule of current angle of the player camera
       rule Rotation =
@@ -106,7 +118,6 @@ entity MainCamera =
           VerticalSpeed = -2.0f
           MaxVelocity = 2.0f
       }
-
 }
 ```
 **Ball**  
