@@ -15,7 +15,7 @@ Casanova has been used for a series of [samples and games](https://github.com/vs
 The language is a research project based on [Giuseppe Maggiore](https://github.com/vs-team/casanova-mk2/tree/master/PhD%20Thesis%20Giuseppe)'s, [Mohamed Abbadi](https://github.com/vs-team/casanova-mk2/tree/master/PhD%20Thesis%20Mohamed)'s, and Francesco Di Giacomo's PhD work. There are various [papers](https://github.com/vs-team/casanova-mk2/tree/master/Papers) written about it.
 
 As an example, consider the sources for a bouncing ball:
-``
+```C++
 module Game
 
 open "UnityEngine.dll"
@@ -40,7 +40,7 @@ worldEntity World = {
     UnityBall     = UnityBall.Find()
   }
 }
-``
+```
 
 We have recently begun with a new branch of our research in the field of [meta compilers](https://github.com/vs-team/metacompiler/) in order to speed up our language-building efforts. The results so far are very encouraging.
 
