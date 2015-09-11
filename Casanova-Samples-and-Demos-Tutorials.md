@@ -9,11 +9,9 @@ Here below is a list of all the games samples that's working and and also the on
 
 [Bouncing Ball](https://github.com/vs-team/casanova-mk2/wiki/Bouncing-Ball)
 
-
+[Snow Flake](https://github.com/vs-team/casanova-mk2/wiki/Snow-Flake)
 
 ## NOT DONE
-
-Snow Flake
 
 Bouncing Balls Field
 
