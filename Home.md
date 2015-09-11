@@ -1,4 +1,4 @@
-The Casanova language is a programming language designed around games.
+The Casanova language is a programming language designed around games<sup>1</sup>. 
 
 The language is oriented towards:
 * *a very easy learning curve*: the syntax is simple and references very basic concepts such as scene, entities, and the flow of time
@@ -15,7 +15,7 @@ Casanova has been used for a series of [samples and games](https://github.com/vs
 The language is a research project based on [Giuseppe Maggiore](https://github.com/vs-team/casanova-mk2/tree/master/PhD%20Thesis%20Giuseppe)'s, [Mohamed Abbadi](https://github.com/vs-team/casanova-mk2/tree/master/PhD%20Thesis%20Mohamed)'s, and Francesco Di Giacomo's PhD work. There are various [papers](https://github.com/vs-team/casanova-mk2/tree/master/Papers) written about it.
 
 As an example, consider the sources for a bouncing ball:
-```
+``
 module Game
 
 open "UnityEngine.dll"
@@ -46,3 +46,5 @@ We have recently begun with a new branch of our research in the field of [meta c
 
 
 Special thanks go to Professors Pieter Spronck, Agostino Cortesi, Michele Bugliesi, Aske Plaat, and Renzo Orsini for their support and constant encouragement.
+
+<sup>1</sup>Precisely, Casanova is a domain language for general game development.
