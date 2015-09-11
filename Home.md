@@ -47,4 +47,4 @@ We have recently begun with a new branch of our research in the field of [meta c
 
 Special thanks go to Professors Pieter Spronck, Agostino Cortesi, Michele Bugliesi, Aske Plaat, and Renzo Orsini for their support and constant encouragement.
 
-<sup>1</sup>Precisely, Casanova is a domain language for general game development.
+<sup>1</sup>### Precisely, Casanova is a domain language for general game development.
