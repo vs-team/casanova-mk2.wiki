@@ -1,6 +1,8 @@
 # Intro
 In this sample you will find a bouncing ball which would bounce whenever it collides with an object. The unity scene has been modified, a basketball field have been added to make it a bit more realistic and a controller has been added as well so that when space is pressed it will shoot a bouncing ball forward in the pointing direction, it's also possible to move the camera and pointing angle with the controller, have fun!
 
+![Bouncing Ball](http://home.deds.nl/~skypooh/img/BouncingBall.png) 
+
 ## Run-able Version
 You can play the demo at this [link](http://med.hro.nl/abbam/Bouncing%20Ball/Web.html).
 
