@@ -242,8 +242,9 @@ entity Boid = {
   }
 }
 ```
-**BoidLeader **  
-The BoidLeader entity will contain the rules that will be applied to the boid leader Position and will manage the Unity the camera to follow the leader as well. The controls for the leader is also applied in this entity.
+
+**BoidLeader**  
+The BoidLeader entity will contain the rules that will be applied to the boid leader. The main camera in Unity will follow the boid leader position since it's also affected by these rules. The controls for the leader is also applied in this entity.
 ```C++
 entity BoidLeader = {
   inherit UnityBoidLeader
