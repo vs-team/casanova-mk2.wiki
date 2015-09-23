@@ -22,7 +22,7 @@ In this section you could follow the codes written in Casanova with comments ass
 
 
 **World**  
-The World entity is the entry point of our game. It contains a Boid leader , a collection of Boids and a collection of circles which will be spawned at the beginning of the game.
+The World entity is the entry point of our game. It contains a Boid leader, a collection of Boids and a collection of circles which will be spawned at the beginning of the game.
 ```C++
 worldEntity World = {
 
@@ -203,12 +203,14 @@ entity Boid = {
     yield (friction * -1.0f) * FrictionFactor
 
   //This rules defines the Position of the boid + Velocity times Delta time,
-  //This rules define the Position dynamics. Position is affected by the Velocity scaled by the time difference between this frame and the previous frame.
+  //This rules define the Position dynamics. Position is affected by,
+  //the Velocity scaled by the time difference between this frame and the previous frame.
   //The formula is p(t + dt) = p(t) + v(t) * dt
   rule Position =
     yield Position + Velocity * dt
 
-  //This rule defines the Velocity dynamics. Velocity is affected by the Acceleration scaled by the time difference between this frame and the previous frame.
+  //This rule defines the Velocity dynamics. Velocity is affected by,
+  //the Acceleration scaled by the time difference between this frame and the previous frame.
   //The formula is v(t + dt) = v(t) + a * dt
   rule Velocity = yield Velocity + Acceleration * dt
 
