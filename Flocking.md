@@ -4,7 +4,7 @@ In this sample we will be presenting a flock of boids whom will always seek and 
 ![SnowFlakes](http://home.deds.nl/~skypooh/img/Flocking.png)
 
 ## Run-able Version
-You can play the demo at this [link](http://med.hro.nl/abbam/SnowFlake/Web.html).
+You can play the demo at this [link](http://med.hro.nl/abbam/Flocking/Web.html).
 
 ## Controls 
 The control to move the Boid leader around is listed below:
