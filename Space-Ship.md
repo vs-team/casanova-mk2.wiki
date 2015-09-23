@@ -4,6 +4,8 @@ While moving through out the universe the environment would also move along with
 
 The controls for the ships and the code are listed in the sections below and have fun!
 
+![Space Ship](http://home.deds.nl/~skypooh/img/SpaceShip.png)
+
 ## Run-able Version
 You can play the demo at this [link](http://med.hro.nl/abbam/SpaceShip/tmp.html).
 
