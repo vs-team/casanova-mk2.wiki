@@ -1,5 +1,5 @@
 # Intro
-In this sample we will be presenting a flock of boids whom will always seek and follow the leader. Apart from following the leader, they will always try to stay together as a group(Cohesion) and also try to not get to close to each other keeping a distance(Separation). We've modified the scene and added some circle's to test the behaviors of the flock and we've also added controls so you could move the leader of the boid. The result can be seen in the image below, there's also a run-able version in the section below, have fun!
+In this sample we will be presenting a flock of boids whom will always seek and follow the leader. Apart from following the leader, they will always try to stay together as a group (Cohesion) and also try to not get to close to each other keeping a distance (Separation). We've modified the scene and added some circle's to test the behaviors of the flock and we've also added controls so you could move the leader of the boid. The result can be seen in the image below, there's also a run-able version in the section below, have fun!
 
 ![SnowFlakes](http://home.deds.nl/~skypooh/img/Flocking.png)
 
