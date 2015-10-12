@@ -40,12 +40,10 @@ worldEntity World = {
     }
 }
 ```
-**Bob**  
-The Bob entity contains the rules to manage Bob. The rules which can be found in this entity will decide when a certain Bob is selected or not and as well which Bob would be highlighted on mouse hover or when selected. When a certain Bob is selected then, an icon would appear above it.
-```C++
 **UnityBob**  
-In UnityBob there is the property IsHit which is used in the entity Bob and the code is as follow(note that the following code is written in C#):
+In UnityBob there are the properties IsHit and MouseHover which is used in the entity Bob, the code is as follow(note that the following code is written in C#):
 ```C++
+//----
  public bool IsHit
 {
   get
@@ -69,7 +67,24 @@ In UnityBob there is the property IsHit which is used in the entity Bob and the 
       return false;
   }
 }
+//-------Code for MouseHover
+  public bool MouseHover
+  {
+    get
+    { return mouseHover; }
+    set
+    {
+      if (!selected)
+      {
+        mouseHover = value;
+        spotlight.enabled = value;
+      }
+    }
+  }
 ```
+**Bob**  
+The Bob entity contains the rules to manage Bob. The rules which can be found in this entity will decide when a certain Bob is selected or not and as well which Bob would be highlighted on mouse hover or when selected. When a certain Bob is selected then, an icon would appear above it.
+```C++
 entity Bob = {
   inherit UnityBob // inherits everything of UnityBob
 
