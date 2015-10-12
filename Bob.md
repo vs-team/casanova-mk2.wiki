@@ -41,9 +41,9 @@ worldEntity World = {
 }
 ```
 **UnityBob**  
-In UnityBob there are the properties IsHit and MouseHover which is used in the entity Bob, the code is as follow(note that the following code is written in C#):
+In UnityBob there are the properties:IsHit, MouseHover and Selected, which are used in the entity Bob and the code is as follow(note that the following code is written in C#):
 ```C++
-//----
+//---- RayCasting at Mouse Location clicked.
  public bool IsHit
 {
   get
@@ -74,11 +74,26 @@ In UnityBob there are the properties IsHit and MouseHover which is used in the e
     { return mouseHover; }
     set
     {
-      if (!selected)
+      if (!selected)//if not selected value is false
       {
         mouseHover = value;
         spotlight.enabled = value;
       }
+    }
+  }
+//-------Code for Selected
+  public bool Selected
+  {
+
+    get
+    {
+      return selected;
+    }
+    set
+    {
+      selected = value;
+      sphere.enabled = value;//Enable icon
+      spotlight.enabled = value;//Lights on
     }
   }
 ```
@@ -147,7 +162,6 @@ entity MainCamera = {
     wait Input.GetKey(KeyCode.Space)
     yield Position + Backward * dt * MaxVelocity
 
-//--------
 //-------- Rotate Left and right
   //This rule will rotate the camera to look Left
   rule Rotation =
@@ -166,7 +180,6 @@ entity MainCamera = {
     //This function is provided by unity.
     yield Quaternion.Euler(0.0f, PlusSpeed , 0.0f) *
     UnityCamera.Rotation * Quaternion.Euler(0.0f, 0.0f, 0.0f)
-//-------
 //------- Rotate up and down
   //This rule will rotate the camera to look up
   rule Rotation =
