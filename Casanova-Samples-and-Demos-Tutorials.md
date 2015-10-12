@@ -13,9 +13,9 @@ Here below is a list of all the games samples that's working and and also the on
 
 [Flocking](https://github.com/vs-team/casanova-mk2/wiki/Flocking)
 
-## NOT DONE
+[Bob](https://github.com/vs-team/casanova-mk2/wiki/Bob)
 
-Bouncing Balls Field
+## NOT DONE
 
 Asteroids Shooter
 
