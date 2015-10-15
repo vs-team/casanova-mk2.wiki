@@ -20,3 +20,11 @@ Here below is a list of all the games samples that's working and and also the on
 ## NOT DONE
 
 Super Mario
+
+# REQUIREMENTS
+The Casanova Samples and Demos Tutorials is suitable for anyone even if you haven't programmed before it's easy to use and have a nice learning curve to it. There are a few steps to be followed before we start with the Tutorials for Casanova.
+
+## Step 1 - Installing Microsoft Visual Studio:
+You will need a computer running a windows system, as this is a big download, ensure that you are up to date with your windows updates first. You will be required to register an account with Microsoft, signing up is free.  
+** Under construction **
+
