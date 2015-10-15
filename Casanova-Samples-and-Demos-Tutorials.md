@@ -13,10 +13,10 @@ Here below is a list of all the games samples that's working and and also the on
 
 [Flocking](https://github.com/vs-team/casanova-mk2/wiki/Flocking)
 
-[Bob](https://github.com/vs-team/casanova-mk2/wiki/Bob)
+[Bob](https://github.com/vs-team/casanova-mk2/wiki/Bob)  
+
+[Asteroid Shooter 3D](https://github.com/vs-team/casanova-mk2/wiki/Asteroid-Shooter-3D)
 
 ## NOT DONE
-
-Asteroids Shooter
 
 Super Mario
