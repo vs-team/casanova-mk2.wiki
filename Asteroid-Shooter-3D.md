@@ -7,3 +7,16 @@ In this sample we tried implementing the Asteroid Shooter in 3D aspect. The scen
 You can play the demo at this [Asteroid Shooter 3D](http://med.hro.nl/abbam/Asteroid%20Shooter3D/Web.html)
 
 ## Controls 
+The controls for Asteroid Shooter 3D is listed below:
+
+
+**Space Shooter**
+* **Mouse**:GUI Navigation
+* **A**:Moves left
+* **D**:Moves right
+* **W**:Moves up
+* **S**:Moves down
+* **Space**:Shoots Beam
+
+## Code 
+In this section you could follow the codes written in Casanova with comments assigned to them.
