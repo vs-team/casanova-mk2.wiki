@@ -4,7 +4,7 @@ In this sample we tried implementing the Asteroid Shooter in 3D aspect. The scen
 ![AsteroidShooter3D](http://home.deds.nl/~skypooh/img/AsteroidShooter3D.png)
 
 ## Run-able Version
-You can play the demo at this [Asteroid Shooter 3D](http://med.hro.nl/abbam/Asteroid%20Shooter3D/Web.html)
+You can play the demo at this link: [Asteroid Shooter 3D](http://med.hro.nl/abbam/Asteroid%20Shooter3D/Web.html)
 
 ## Controls 
 The controls for Asteroid Shooter 3D is listed below:
