@@ -1,4 +1,4 @@
-***[WORKSHOP MATERIALS]***
+***[[WORKSHOP MATERIALS](https://github.com/vs-team/casanova-mk2/wiki/Workshop)]***
 
 The Casanova language is a programming language designed around games<sup>1</sup>. 
 
