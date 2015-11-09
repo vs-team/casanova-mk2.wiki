@@ -1,3 +1,5 @@
+***[WORKSHOP MATERIALS]***
+
 The Casanova language is a programming language designed around games<sup>1</sup>. 
 
 The language is oriented towards:
