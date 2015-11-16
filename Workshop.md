@@ -31,6 +31,6 @@ These are the options needed in order to work with Casanova. If Visual Studio is
 This will install the latest free version of Microsoft Visual Studio.
 
 ## Step 2 - Installing F# Tools 4.0 (FSharp Bundle):
-At the following link [F# Tools 4.0](https://www.microsoft.com/en-us/download/confirmation.aspx?id=44941) we can download the installer for the F# Tools 4.0. The F# Tools is needed in order for Casanova to work properly. 
+At the following link [F# Tools 4.0](https://www.microsoft.com/en-us/download/confirmation.aspx?id=48179) we can download the installer for the F# Tools 4.0. The F# Tools is needed in order for Casanova to work properly. 
 
 **Done**
