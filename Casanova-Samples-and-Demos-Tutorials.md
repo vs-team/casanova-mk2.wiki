@@ -1,6 +1,6 @@
-# INTRODUCTION
+# **INTRODUCTION**
 Here you will find editing samples and demos of games made with Casanova.
-# LIST OF GAMES:
+# **LIST OF GAMES:**
 Here below is a list of all the games samples that's working and and also the ones that's still under development.
 ## DONE
 
@@ -21,10 +21,24 @@ Here below is a list of all the games samples that's working and and also the on
 
 Super Mario
 
-# REQUIREMENTS
-The Casanova Samples and Demos Tutorials is suitable for anyone even if you haven't programmed before it's easy to use and have a nice learning curve to it. There are a few steps to be followed before we start with the Tutorials for Casanova.
+# **REQUIREMENTS**
+The following can be installed in order to work with Casanova and this is also a guide for a clean installation, to work with Casanova and Unity Engine.
+* Unity 5.2.0f3
+* F# Tools 4.0 (FSharpBundle)
+* **_Optional*_** Microsoft Visual Studio
 
-## Step 1 - Installing Microsoft Visual Studio:
-You will need a computer running a windows system, as this is a big download, ensure that you are up to date with your windows updates first. You will be required to register an account with Microsoft, signing up is free.  
-** Under construction **
+## Step 1 - Installing Unity5.2.0f3:
+At the following link [Unity 5](https://unity3d.com/get-unity/download/archive) we can download the download assistant for Unity. 
 
+
+![Unity Download Assistant](http://home.deds.nl/~skypooh/img/UnityInstaller2.PNG)
+
+
+These are the options needed in order to work with Casanova. If Visual Studio is preferred as an editor for the coding of C# Scripts, then we may check in the following option:  
+**Optional*** "**_Microsoft Visual Studio Tools for Unity_**".   
+This will install the latest free version of Microsoft Visual Studio.
+
+## Step 2 - Installing F# Tools 4.0 (FSharp Bundle):
+At the following link [F# Tools 4.0](https://www.microsoft.com/en-us/download/confirmation.aspx?id=48179) we can download the installer for the F# Tools 4.0. The F# Tools is needed in order for Casanova to work properly. 
+
+**Done**
