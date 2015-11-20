@@ -22,7 +22,7 @@ Here below is a list of all the games samples that's working and and also the on
 Super Mario
 
 # **REQUIREMENTS**
-The following can be installed in order to work with Casanova and this is also a guide for a clean installation, to work with Casanova and Unity Engine.
+The following can be installed in order to follow The Casanova Samples and Demos Tutorials. This is also a guide for a clean installation, to work with Casanova and Unity Engine.
 * Unity 5.2.0f3
 * F# Tools 4.0 (FSharpBundle)
 * **_Optional*_** Microsoft Visual Studio
