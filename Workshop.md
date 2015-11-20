@@ -20,13 +20,13 @@ The following can be installed in order to work with Casanova and this is also a
 * **_Optional*_** Microsoft Visual Studio
 
 ## Step 1 - Installing Unity5.2.0f3:
-At the following link [Unity 5.2.0f3](https://unity3d.com/get-unity/download/archive) we can download the download assistant for Unity. 
+At the following link [Unity 5](https://unity3d.com/get-unity/download/archive) we can download the download assistant for Unity. 
 
 
 ![Unity Download Assistant](http://home.deds.nl/~skypooh/img/UnityInstaller2.PNG)
 
 
-These are the options needed in order to work with Casanova. If Visual Studio is preffered as an editor for the coding of C# Scripts, then we may check in the following option:  
+These are the options needed in order to work with Casanova. If Visual Studio is preferred as an editor for the coding of C# Scripts, then we may check in the following option:  
 **Optional*** "**_Microsoft Visual Studio Tools for Unity_**".   
 This will install the latest free version of Microsoft Visual Studio.
 
