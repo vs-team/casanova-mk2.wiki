@@ -69,7 +69,7 @@ We will now provide a sample code for a moving cube in Casanova, using the **Fin
 
 In the following image you can follow the way the **proxy** interacts with the Transform component. The proxy sends the Logic to gameObject, gameObject updates the **Transform** with the** Casanova proxy logic** (note that we made a property called Position in UnityMyCube, which sets and gets the transform.position of the gameObject it’s attached to).
 
-![Casanova Proxy Interaction](http://home.deds.nl/~skypooh/img/UnityMyCubeInstantiate.PNG)
+![Casanova Proxy Interaction](http://home.deds.nl/~skypooh/img/CasanovaProxyInteraction.PNG)
 
 
 **Under construction!**
