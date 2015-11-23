@@ -11,5 +11,65 @@ Since Unity is based on Components. Every entity in unity implements a series of
 
 ![Proxy](http://home.deds.nl/~skypooh/img/UnityComponents.PNG)
 
+# Casanova Proxy – Moving, Finding and Instantiating MyCube
+In this section we will provide you with a sample code to move, find and instantiate MyCube with use of Casanova proxy (UnityMyCube). This is done by the following the steps below.
+
+## Moving MyCube – Attaching the proxy (1)
+For moving a cube using Casanova, we must first add the proxy as a component to the gameObject. This is done by the following steps:
+
+* Click on MyCube and on the Inspector windows click on **Add Component->New Script**
+* Name the script UnityCube and make sure that the language is C#
+
+![Attaching the proxy](http://home.deds.nl/~skypooh/img/AddingScript.PNG)
+
+## Moving MyCube – UnityMyCube.Position (2)
+Now we need to make the proxy able to get the position of MyCube to use it later in Casanova, and at the same time we want to hide the complexity Unity library.
+
+* Double click the just created script in Unity (At the Project tab, click Assets and UnityMyCube.cs script will be visible). Visual studio should appear.
+* On Visual studio open the tab **View** and then click on **Solution Explorer**, then on the solution explorer follow the tree solution:  **Solution ‘MyFirstSample’(projects) -> MyFirstSample.CSharp-> Assets-> UnityCube.cs**
+* The windows that just opened is called code inspector
+
+![Code inspector](http://home.deds.nl/~skypooh/img/UnityMyCubeInspector.PNG)
+
+* In the code inspector of UnityMyCube add a property named Position of type Vector3, which sets and gets the position of the transform component of MyCube.
+
+![Position property in proxy](http://home.deds.nl/~skypooh/img/UnityMyCubePosition.PNG)
+
+In the next step we will show you how to manipulate MyCube Position with use of UnityMyCube as proxy. 
+
+## Moving MyCube – Finding/Instantiating MyCube (3)
+Before moving to Casanova, we need to add to add a **static method** that finds and returns **MyCube** from the **Unity Scene** (remember that we are hiding Unity library under a logical interface).
+
+### Find()
+![Static Find method](http://home.deds.nl/~skypooh/img/UnityMyCubeFind.PNG)
+
+* Find() does the following:
+    1. Searches for a GameObject called “MyCube”, among all possible objects in the Scene
+    2. **Selects** and returns the component, among all possible components in the selected gameObject, whose type is UnityMyCube (Not that we added UnityMyCube as a component to MyCube in step 1). The returned component is now able to interact with the position of MyCube. 
+
+### Instantiate()
+In case we’re using prefabs, we need to add to add a **static method** that creates and returns **MyCube** from the **Unity Scene**.
+
+![Static Instantiate method](http://home.deds.nl/~skypooh/img/UnityMyCubeInstantiate.PNG)
+
+* Instantiate() does the following:
+    1. **Creates** a GameObject called “MyCube” by **loading** the _prefab_ from the folder called “**Resources**”.
+    2. Upon instantiate, returns the component, among all possible components in the created gameObject, whose type is UnityMyCube. The returned component is now able to interact with the position of MyCube
+
+Now we will show you how to write a simple line to manipulate the Position of MyCube with Casanova.
+
+### Moving MyCube – Casanova (4)
+We will now provide a sample code for a moving cube in Casanova, using the **Find()** method.
+
+* Inside the Asset folder, open **World.cnv**
+* And copy the following inside (overwriting what’s already inside):
+
+[block code]
+
+
+In the following image you can follow the way the **proxy** interacts with the Transform component. The proxy sends the Logic to gameObject, gameObject updates the **Transform** with the** Casanova proxy logic** (note that we made a property called Position in UnityMyCube, which sets and gets the transform.position of the gameObject it’s attached to).
+
+![Casanova Proxy Interaction](http://home.deds.nl/~skypooh/img/UnityMyCubeInstantiate.PNG)
+
 
 **Under construction!**
