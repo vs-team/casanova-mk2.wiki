@@ -7,7 +7,7 @@ In this sample you will find a field of **snowflakes** falling down from the sky
 You can play the demo at this [link](http://med.hro.nl/abbam/SnowFlake/Web.html).
 
 # Downloads
-### Full Source code
+### Source code
 The **Snow Flake - Full Project** can be downloaded [here]()
 ### Proxy
 All the **proxy** used in this **project** can be downloaded [here]()
@@ -24,8 +24,8 @@ In this section you could follow the codes written in **Casanova** with comments
 
 ##World  
 The **World entity** is the **entry point** of our game. It contains the following:
-* **_A Camera_**
-* **_A Collection of Snow Flakes_**
+* _A Camera_
+* _A Collection of Snow Flakes_
 ```C++
 worldEntity World = {
   MainCamera : MainCamera // Unity Camera
@@ -65,7 +65,7 @@ worldEntity World = {
 ```
 ## MainCamera
 The **MainCamera entity** manages the control for the main camera in unity, the control is used for:
-* **_Moving the camera pointer_**
+* _Moving the camera pointer_
 ```C++
 entity MainCamera = {
   inherit UnityCamera // inherits everythign of UnityCamera
