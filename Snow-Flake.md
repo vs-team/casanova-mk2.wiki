@@ -22,7 +22,7 @@ The **control** to look around with the camera is listed below:
 In this section you could follow the codes written in **Casanova** with comments assigned to them.
 
 
-**World**  
+##World  
 The **World entity** is the **entry point** of our game. It contains the following:
 * A Camera
 * A Collection of Snow Flakes.
