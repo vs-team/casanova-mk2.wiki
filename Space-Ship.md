@@ -11,7 +11,7 @@ You can play the demo at this [link](http://med.hro.nl/abbam/SpaceShip/tmp.html)
 ### Full Source code
 The **Space Ship - Full Project** can be downloaded [here]()
 ### Proxy
-The all the **proxy** used in this **project** can be downloaded [here]()
+All the **proxy** used in this **project** can be downloaded [here]()
 
 # Controls 
 The controls for **Space Ship** is listed below:
@@ -112,12 +112,12 @@ entity Ship =
 ```
 
 ## Engine
-The Engine entity contains the following:
-* A Controller that contains the keys pressed, with the Velocity and Rotation factor that follows up when pressed.
+The **Engine entity** contains the following:
+* A Controller that contains the keys pressed, with the Velocity and Rotation factor that follows up when pressed
 * An option of keys you can press  
 * Rule that will define the Velocity 
 * Rule that will define the Rotation 
-* Rule that control the state of the engine.
+* Rule that control the state of the engine
 
 ```C++
 //Entity Engine
