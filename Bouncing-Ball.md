@@ -1,12 +1,18 @@
 # Intro
-In this sample you will find a bouncing ball which would bounce whenever it collides with an object. The unity scene has been modified, a basketball field have been added to make it a bit more realistic and a controller has been added as well so that when space is pressed it will shoot a bouncing ball forward in the pointing direction, it's also possible to move the camera and pointing angle with the controller, have fun!
+In this sample you will find a **bouncing ball** which would bounce whenever it collides with an object. The unity scene has been modified, a basketball field have been added to make it a bit more realistic and a controller has been added as well so that when space is pressed it will shoot a bouncing ball forward in the pointing direction, it's also possible to move the camera and pointing angle with the controller. The main **purpose** for this sample is to understand how to deal with **Unity Physics**, in the proxy we have defined the Physics for Unity which will be manipulated with the **logic** made in **Casanova**, have fun!
 
 ![Bouncing Ball](http://home.deds.nl/~skypooh/img/BouncingBall.png) 
 
 ## Run-able Version
 You can play the demo at this [link](http://med.hro.nl/abbam/Bouncing%20Ball/Web.html).
 
-## Controls 
+# Downloads
+### Source code
+The **Bouncing Ball - Full Project** can be downloaded [here]()
+### Proxy
+All the **proxy** used in this **project** can be downloaded [here]()
+
+# Controls 
 The controls for shooting a bouncing ball, moving the camera and camera pointer are listed below:
 
 
@@ -24,12 +30,17 @@ The controls for shooting a bouncing ball, moving the camera and camera pointer 
 * **Space**:Shoot
 
 
-## Code 
-In this section you could follow the codes written in Casanova with comments assigned to them.
+# Code 
+In this section you could follow the codes written in **Casanova** with comments assigned to them.
 
 
-**World**  
-The World entity is the entry point of our game. It contains the camera, a collection of balls and the control to shoot a bouncing ball.
+## World 
+The **World entity** is the **entry point** of our game. It contains the following:
+
+* A Camera
+* A collection of balls
+* The control to shoot a bouncing ball
+
 ```C++
 worldEntity World = {
   //Field names : Type 
@@ -62,8 +73,9 @@ worldEntity World = {
     }
   }
 ```
-**MainCamera**  
-The MainCamera entity manages the controls for the main camera in unity, the controls are used for:
+
+## MainCamera
+The **MainCamera entity** manages the controls for the main camera in unity, the controls are used for:
 * Moving the camera position
 * Moving the camera pointer
 ```C++
@@ -104,7 +116,6 @@ entity MainCamera =
         wait Input.GetKey(KeyCode.Q)
         yield Position + Down * dt * MaxVelocity
 
-
       //Rule of current angle of the player camera
       rule Rotation =
         //We compute the directions towards which the mouse is moving by computing the delta between: the starting position
@@ -122,8 +133,8 @@ entity MainCamera =
       }
 }
 ```
-**Ball**  
-The Ball entity will manage the rules that will be applied to the ball that will be added to Unity. More detailed information is added in the comment section through out the code below.
+## Ball
+The **Ball entity** will manage the rules that will be applied to the ball that will be added to Unity. More detailed information is added in the comments through out the code below.
 ```C++
 entity Ball = {
   inherit UnityBall // Inherits everything of UnityBall
