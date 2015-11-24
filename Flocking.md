@@ -7,7 +7,7 @@ In this sample we will be presenting a **flock of boids** whom will always seek 
 You can play the demo at this [link](http://med.hro.nl/abbam/Flocking/Web.html).
 
 # Downloads
-### Full Source code
+### Source code
 The **Flocking - Full Project** can be downloaded [here]()
 ### Proxy
 All the **proxy** used in this **project** can be downloaded [here]()
@@ -16,19 +16,19 @@ All the **proxy** used in this **project** can be downloaded [here]()
 The **control** to move the Boid leader around is listed below:
 
 **Movement**
-* **W**:Move Up  
-* **S**:Move Down  
-* **A**:Move Left  
-* **D**:Move Right
+* **_W_**_:Move Up_  
+* **_S_**_:Move Down_  
+* **_A_**_:Move Left_  
+* **_D_**_:Move Right_
 
 # Code 
 In this section you could follow the codes written in **Casanova** with comments assigned to them.
 
 ## World
 The **World entity** is the **entry point** of our game. It contains the following:
-* A Boid leader
-* A collection of Boids 
-* A collection of circles which will be spawned at the beginning of the game
+* _A Boid leader_
+* _A collection of Boids_ 
+* _A collection of circles which will be spawned at the beginning of the game_
 ```C++
 worldEntity World = {
 
@@ -53,10 +53,10 @@ worldEntity World = {
 ```
 ## Boid  
 The **Boid entity** contains all the rules that will be applied to the boid such as:  
-* Seek  
-* Cohesion  
-* Separation
-* Acceleration
+* _Seek_  
+* _Cohesion_  
+* _Separation_
+* _Acceleration_
 
 For further detailed information you could follow the comments through the code below.
 ```C++
