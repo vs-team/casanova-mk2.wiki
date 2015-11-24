@@ -11,7 +11,7 @@ Here you can find a list of **samples and demos** designed with the main purpose
 [Here](https://github.com/vs-team/casanova-mk2/wiki/Workshop) you could learn the basics of **Casanova** in 2 hours, using the materials that were provided for a previous **Casanova Workshop**.
 
 # **LIST OF GAMES:**
-Here below you will find a list of **samples and demos**. These samples have been developed with Casanova. By clicking the following links in the next section you could follow the tutorials of how the code for the samples were implemented in **Casanova** (the proxy and source code will be available for download).
+Here below you will find a list of **samples and demos**. These samples have been developed with Casanova. By clicking the following links in the next section you could follow the tutorials of how the code for the samples were implemented in **Casanova** (the **proxy and source code** will also be available for download).
 ## Samples and Demos
 
 **_Casanova Basics  -_** [Space Ship](https://github.com/vs-team/casanova-mk2/wiki/Space-Ship)
