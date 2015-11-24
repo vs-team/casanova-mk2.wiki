@@ -16,7 +16,7 @@ All the **proxy** used in this **project** can be downloaded [here]()
 The **control** to look around with the camera is listed below:
 
 **Camera**
-* **Mouse**:Pointer
+* **_Mouse_**_:Pointer_
 
 # Code 
 In this section you could follow the codes written in **Casanova** with comments assigned to them.
@@ -24,8 +24,8 @@ In this section you could follow the codes written in **Casanova** with comments
 
 ##World  
 The **World entity** is the **entry point** of our game. It contains the following:
-* A Camera
-* A Collection of Snow Flakes.
+* **_A Camera_**
+* **_A Collection of Snow Flakes_**
 ```C++
 worldEntity World = {
   MainCamera : MainCamera // Unity Camera
@@ -65,7 +65,7 @@ worldEntity World = {
 ```
 ## MainCamera
 The **MainCamera entity** manages the control for the main camera in unity, the control is used for:
-* Moving the camera pointer
+* **_Moving the camera pointer_**
 ```C++
 entity MainCamera = {
   inherit UnityCamera // inherits everythign of UnityCamera
