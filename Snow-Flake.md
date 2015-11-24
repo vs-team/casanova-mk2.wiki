@@ -1,23 +1,31 @@
 # Intro
-In this sample you will find a field of snowflakes falling down from the sky around you. With use of Casanova we've modified each snowflake to have it's own behavior on the field and we've also added a terrain and extra's to the unity scene. It's also possible to move the camera to look around so have fun! 
+In this sample you will find a field of **snowflakes** falling down from the sky around you. With use of **Casanova** we've modified each **snowflake** to have it's own behavior on the field and we've also added a terrain and extra's to the unity scene. It's also possible to move the camera to look around. The main **purpose** of this sample is to show you an example of how to implement **Casanova Physics**, have fun! 
+
 ![SnowFlakes](http://home.deds.nl/~skypooh/img/SnowFlake.png)
 
 ## Run-able Version
 You can play the demo at this [link](http://med.hro.nl/abbam/SnowFlake/Web.html).
 
-## Controls 
-The control to look around with the camera is listed below:
+# Downloads
+### Full Source code
+The **Snow Flake - Full Project** can be downloaded [here]()
+### Proxy
+All the **proxy** used in this **project** can be downloaded [here]()
 
+# Controls 
+The **control** to look around with the camera is listed below:
 
 **Camera**
 * **Mouse**:Pointer
 
-## Code 
-In this section you could follow the codes written in Casanova with comments assigned to them.
+# Code 
+In this section you could follow the codes written in **Casanova** with comments assigned to them.
 
 
 **World**  
-The World entity is the entry point of our game. It contains the camera and a collection of Snow Flakes.
+The **World entity** is the **entry point** of our game. It contains the following:
+* A Camera
+* A Collection of Snow Flakes.
 ```C++
 worldEntity World = {
   MainCamera : MainCamera // Unity Camera
@@ -55,8 +63,8 @@ worldEntity World = {
   }
 }
 ```
-**MainCamera**  
-The MainCamera entity manages the control for the main camera in unity, the control is used for:
+## MainCamera
+The **MainCamera entity** manages the control for the main camera in unity, the control is used for:
 * Moving the camera pointer
 ```C++
 entity MainCamera = {
@@ -80,8 +88,8 @@ entity MainCamera = {
 }
 
 ```
-**SnowFlake**  
-The SnowFlake entity will manage the rules that will be applied to the SnowFlake that will be added to Unity, the rules defines the behaviour of each SnowFlake on the field. The SnowFlake also uses the MainCamera position so that it will always spawn more SnowFlake around the MainCamera(Point of view). More detailed information is added in the comment section through out the code below.
+## SnowFlake
+The **SnowFlake entity** will manage the **rules** that will be applied to the SnowFlake that will be added to Unity, the rules defines the **behaviour** of _each_ **SnowFlake** on the field. The SnowFlake also uses the MainCamera position so that it will always **spawn** more **SnowFlake** _around_ the **MainCamera(Position)**. More detailed information is added in the comment section through out the code below.
 ```C++
 entity SnowFlake = {
   inherit UnitySnowFlake //inherit everything of UnitySnowFlake
