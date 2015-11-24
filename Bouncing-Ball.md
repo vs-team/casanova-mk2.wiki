@@ -17,17 +17,17 @@ The controls for shooting a bouncing ball, moving the camera and camera pointer 
 
 
 **Camera**
-* **W**:Forward  
-* **S**:Backward  
-* **A**:Left  
-* **D**:Right  
-* **E**:Up
-* **Q**:Down
-* **Mouse**:Pointer
+* **_W_**_:Forward_  
+* **_S_**_:Backward_  
+* **_A_**_:Left_  
+* **_D_**_:Right_  
+* **_E_**_:Up_
+* **_Q_**_:Down_
+* **_Mouse_**_:Pointer_
 
 
 **Shoot a Bouncing Ball**
-* **Space**:Shoot
+* **_Space_**_:Shoot_
 
 
 # Code 
@@ -37,9 +37,9 @@ In this section you could follow the codes written in **Casanova** with comments
 ## World 
 The **World entity** is the **entry point** of our game. It contains the following:
 
-* A Camera
-* A collection of balls
-* The control to shoot a bouncing ball
+* _A Camera_
+* _A collection of balls_
+* _The control to shoot a bouncing ball_
 
 ```C++
 worldEntity World = {
@@ -76,8 +76,8 @@ worldEntity World = {
 
 ## MainCamera
 The **MainCamera entity** manages the controls for the main camera in unity, the controls are used for:
-* Moving the camera position
-* Moving the camera pointer
+* _Moving the camera position_
+* _Moving the camera pointer_
 ```C++
 entity MainCamera =
     {
