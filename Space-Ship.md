@@ -8,7 +8,7 @@ While moving through out the universe the environment would also move along with
 You can play the demo at this [link](http://med.hro.nl/abbam/SpaceShip/tmp.html).
 
 # Downloads
-### Full Source code
+### Source code
 The **Space Ship - Full Project** can be downloaded [here]()
 ### Proxy
 All the **proxy** used in this **project** can be downloaded [here]()
@@ -18,21 +18,20 @@ The controls for **Space Ship** is listed below:
 
 **Space Ship**
 
-* **W**:Forward  
-* **S**:Backward  
-* **A**:Left  
-* **D**:Right  
-* **X**:Forward Boost
+* **_W_**_:Forward_
+* **_S_**_:Backward_
+* **_A_**_:Left_
+* **_D_**_:Right_
+* **_X_**_:Forward Boost_
 
 # Code 
 In this section you could follow the codes written in **Casanova** with comments assigned to them.
 
-
 ## World
 The **World entity** is the **entry point** of our game. It contains the following:
 
-* A Ship
-* The star field (UnityParticleSystem) 
+* _A Ship_
+* _The star field (UnityParticleSystem)_
 
 ```C++
 worldEntity World = 
@@ -61,10 +60,10 @@ worldEntity World =
 ```
 
 
-##Ship
+## Ship
 The **Ship entity** contains 2 **engines** and manages the **rules** for these engines, the engines are as follow:
-*  FrontEngine  
-*  SideEngine
+* _FrontEngine_
+* _SideEngine_
   
 The **rule** that updates **Rotation and Position** of the ship, depends on the **stage** of the **ship engines**.
 
@@ -113,11 +112,11 @@ entity Ship =
 
 ## Engine
 The **Engine entity** contains the following:
-* A Controller that contains the keys pressed, with the Velocity and Rotation factor that follows up when pressed
-* An option of keys you can press  
-* Rule that will define the Velocity 
-* Rule that will define the Rotation 
-* Rule that control the state of the engine
+* **_A Controller that contains the keys pressed, with the Velocity and Rotation factor that follows up when pressed_**
+* _An option of keys you can press_
+* _Rule that will define the Velocity_
+* _Rule that will define the Rotation_
+* _Rule that control the state of the engine_
 
 ```C++
 //Entity Engine
