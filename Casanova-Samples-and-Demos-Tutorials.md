@@ -1,44 +1,31 @@
 # **INTRODUCTION**
-Here you will find editing samples and demos of games made with Casanova.
+Here we can find a list of **samples and demos** that was designed with the main purpose of **_teaching_** **Casanova**. By following these samples you will learn how to deal with the following in:
+
+* **Casanova Basic & Constructs**
+* **Unity physics with Casanova**
+* **Physic with Casanova**
+* **Collections with Casanova**
+* **Selection with Casanova**
+* **A full demo of all above implemented**
+
+It is **important!** that we understand the way the **Casanova proxy** works, [here](https://github.com/vs-team/casanova-mk2/wiki/Casanova-Proxy) we could follow the Casanova proxy in detail. The basics for **Casanova** can also be followed [here](https://github.com/vs-team/casanova-mk2/wiki/Workshop) which are materials that can be used to get you started with the complete basic of Casanova. 
+
 # **LIST OF GAMES:**
-Here below is a list of all the games samples that's working and and also the ones that's still under development.
-## DONE
+Here below we find a list of **samples and demos**. These samples have been developed with Casanova. By clicking the following links in the next section you could follow the tutorial of how the code for the sample were implemented in **Casanova** (the source code will be available as well for download).
+## Samples and Demos
 
-[Space Ship](https://github.com/vs-team/casanova-mk2/wiki/Space-Ship)
+**_Casanova Basics  -_** [Space Ship](https://github.com/vs-team/casanova-mk2/wiki/Space-Ship)
 
+**_Unity Physics  -_** [Bouncing Ball](https://github.com/vs-team/casanova-mk2/wiki/Bouncing-Ball)
 
-[Bouncing Ball](https://github.com/vs-team/casanova-mk2/wiki/Bouncing-Ball)
+**_Casanova Physics  -_** [Snow Flake](https://github.com/vs-team/casanova-mk2/wiki/Snow-Flake)
 
-[Snow Flake](https://github.com/vs-team/casanova-mk2/wiki/Snow-Flake)
+**_Collections  -_** [Flocking](https://github.com/vs-team/casanova-mk2/wiki/Flocking)
 
-[Flocking](https://github.com/vs-team/casanova-mk2/wiki/Flocking)
+**_Selection  -_** [Bob](https://github.com/vs-team/casanova-mk2/wiki/Bob)  
 
-[Bob](https://github.com/vs-team/casanova-mk2/wiki/Bob)  
+**_Full Demo  -_** [Asteroid Shooter 3D](https://github.com/vs-team/casanova-mk2/wiki/Asteroid-Shooter-3D)
 
-[Asteroid Shooter 3D](https://github.com/vs-team/casanova-mk2/wiki/Asteroid-Shooter-3D)
-
-## NOT DONE
-
-Super Mario
 
 # **REQUIREMENTS**
-The following can be installed in order to follow The Casanova Samples and Demos Tutorials. This is also a guide for a clean installation, to work with Casanova and Unity Engine.
-* Unity 5.2.0f3
-* F# Tools 4.0 (FSharpBundle)
-* **_Optional*_** Microsoft Visual Studio
-
-## Step 1 - Installing Unity5.2.0f3:
-At the following link [Unity 5](https://unity3d.com/get-unity/download/archive) we can download the download assistant for Unity. 
-
-
-![Unity Download Assistant](http://home.deds.nl/~skypooh/img/UnityInstaller2.PNG)
-
-
-These are the options needed in order to work with Casanova. If Visual Studio is preferred as an editor for the coding of C# Scripts, then we may check in the following option:  
-**Optional*** "**_Microsoft Visual Studio Tools for Unity_**".   
-This will install the latest free version of Microsoft Visual Studio.
-
-## Step 2 - Installing F# Tools 4.0 (FSharp Bundle):
-At the following link [F# Tools 4.0](https://www.microsoft.com/en-us/download/confirmation.aspx?id=48179) we can download the installer for the F# Tools 4.0. The F# Tools is needed in order for Casanova to work properly. 
-
-**Done**
+The **requirements** can be found [here](https://github.com/vs-team/casanova-mk2/wiki/Workshop).
