@@ -1,5 +1,5 @@
 # Intro
-In this sample we will be using the **function** called** RayCast** _from_ **Unity**, we will be using Bob as test subject, to try out the **RayCast** function.
+In this sample we will be using the **function** called **RayCast** _from_ **Unity**, we will be using Bob as test subject, to try out the **RayCast** function.
 On mouse hover Bob would be highlighted, if you **click** _on_ **Bob**, **Bob** would be **selected** and would start walking straight. An **icon** would appear above **Bob** head, showing **Bob** _is_ **active/selected**(with the help of spotlight we indicate that "this" Bob is active). If you click away or select another one of the other Bob then "this" Bob would stop moving. We've modified the scene and terain. The result can be seen in the image below, there's also a run-able version in the section below. The main **purpose** for this sample is to show how you can _deal_ with **selection** when using **Casanova**, have fun!
 
 ![Bobs](http://home.deds.nl/~skypooh/img/Bob.png)
@@ -17,12 +17,12 @@ All the **proxy** used in this **project** can be downloaded [here]()
 The **control** for Bob and for moving the camera around is listed below:
 
 **MainCamera - Keyboard**
-* **W**: Look Up
-* **S**: Look Down
-* **A**: Look Left  
-* **D**: Look Right  
-* **LeftShift**: Move Forward
-* **Space**: Move Backward
+* **_W_**_: Look Up_
+* **_S_**_: Look Down_
+* **_A_**_: Look Left  _
+* **_D_**_: Look Right _ 
+* **_LeftShift_**_: Move Forward_
+* **_Space_**_: Move Backward_
 
 **Bob - Mouse**
 * **LeftClick**: Able to select Bob.
@@ -32,8 +32,8 @@ In this section you could follow the codes written in **Casanova** with comments
 
 ## World  
 The **World entity** is the **entry point** of our game. It contains the following:
-* A collection of Bobs (which will be spawned at the beginning of the game)
-* The main camera for Unity.
+* _A collection of Bobs (which will be spawned at the beginning of the game)_
+* _The main camera for Unity_
 ```C++
 worldEntity World = { 
   bobbies : [Bob]   //Array list of Bob
@@ -49,9 +49,9 @@ worldEntity World = {
 
 ## Bob  
 The **Bob entity** contains the rules to manage Bob. The rules which can be found in this entity will decide when:
-* A Bob is selected
-* A Bob is highlighted **_(on Mouse-Over or selected)_**
-* An icon will appears above Bob head **_(when selected)_**
+* _A Bob is selected_
+* _A Bob is highlighted_ **_(on Mouse-Over or selected)_**
+* _An icon will appears above Bob head_ **_(when selected)_**
 
 Further detail about **IsHit** can be found in the **proxy**. which be _downloaded_ at the **Download section**.
 
