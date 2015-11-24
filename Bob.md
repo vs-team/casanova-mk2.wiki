@@ -17,15 +17,15 @@ All the **proxy** used in this **project** can be downloaded [here]()
 The **control** for Bob and for moving the camera around is listed below:
 
 **MainCamera - Keyboard**
-* **_W_**_: Look Up_
-* **_S_**_: Look Down_
-* **_A_**_: Look Left  _
-* **_D_**_: Look Right _ 
-* **_LeftShift_**_: Move Forward_
-* **_Space_**_: Move Backward_
+* **_W_**_:Look Up_
+* **_S_**_:Look Down_
+* **_A_**_:Look Left_
+* **_D_**_:Look Right_ 
+* **_LeftShift_**_:Move Forward_
+* **_Space_**_:Move Backward_
 
 **Bob - Mouse**
-* **LeftClick**: Able to select Bob.
+* **_LeftClick_**_:Able to select Bob_
 
 # Code 
 In this section you could follow the codes written in **Casanova** with comments assigned to them.
