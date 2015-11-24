@@ -112,7 +112,7 @@ entity Ship =
 
 ## Engine
 The **Engine entity** contains the following:
-* **_A Controller that contains the keys pressed, with the Velocity and Rotation factor that follows up when pressed_**
+* _A Controller that contains the keys pressed, with the Velocity and Rotation factor that follows up when pressed_
 * _An option of keys you can press_
 * _Rule that will define the Velocity_
 * _Rule that will define the Rotation_
