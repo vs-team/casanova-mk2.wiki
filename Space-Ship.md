@@ -1,28 +1,44 @@
 # Intro
-In this sample you would find a Space ship which could be controlled using keys to move through out the space.
-While moving through out the universe the environment would also move along with you. The controls for the ships and the code are listed in the sections below and have fun!
+In this sample you would find a **Space ship** which could be controlled using keys to move through out the space.
+While moving through out the universe the environment would also move along with you. The main **purpose** of this sample is to make use of the **basic constructs** in **Casanova**. The controls for the ships and the code are listed in the sections below with comments attached to them explaining how it works, have fun!
 
 ![Space Ship](http://home.deds.nl/~skypooh/img/SpaceShip.png)
+
 ## Run-able Version
 You can play the demo at this [link](http://med.hro.nl/abbam/SpaceShip/tmp.html).
 
-## Controls 
+# Downloads
+### Full Source code
+The **Space Ship - Full Project** can be downloaded [here]()
+### Proxy
+The all the **proxy** used in this **project** can be downloaded [here]()
+
+# Controls 
+The controls for **Space Ship** is listed below:
+
+**Space Ship**
+
 * **W**:Forward  
 * **S**:Backward  
 * **A**:Left  
 * **D**:Right  
 * **X**:Forward Boost
 
-## Code 
-In this section you could follow the codes written in Casanova with comments assigned to them.
+# Code 
+In this section you could follow the codes written in **Casanova** with comments assigned to them.
 
 
-**World**  
-The World entity is the entry point of our game. It contains a ship and the star field (UnityParticleSystem).
+## World
+The **World entity** is the **entry point** of our game. It contains the following:
+
+* A Ship
+* The star field (UnityParticleSystem) 
+
 ```C++
 worldEntity World = 
 {
-// Fieldname : Type that will be assigned
+//General structure example: 
+//Fieldname : Type <-| that will be assigned
   Ship : Ship
   UnityParticleSystem : UnityParticleSystem
 
@@ -45,12 +61,12 @@ worldEntity World =
 ```
 
 
-**Ship**  
- Here we have the ship which contains 2 engines:  
+##Ship
+The **Ship entity** contains 2 **engines** and manages the **rules** for these engines, the engines are as follow:
 *  FrontEngine  
 *  SideEngine
   
-And the rules that update the position and the rotation of the ship. Rotation and position depend on the stage of the ship engines.
+The **rule** that updates **Rotation and Position** of the ship, depends on the **stage** of the **ship engines**.
 
 ```C++
 entity Ship =
@@ -95,14 +111,13 @@ entity Ship =
   }
 ```
 
-**Engine**  
-Here we define the engine as a collection of:
-* controllers, 
-* an option of keys you can press,  
-* the velocity, and 
-* the maximum rotation degree.
-
-And the rules that control the state of the engine.
+## Engine
+The Engine entity contains the following:
+* A Controller that contains the keys pressed, with the Velocity and Rotation factor that follows up when pressed.
+* An option of keys you can press  
+* Rule that will define the Velocity 
+* Rule that will define the Rotation 
+* Rule that control the state of the engine.
 
 ```C++
 //Entity Engine
