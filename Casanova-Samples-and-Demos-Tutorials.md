@@ -1,12 +1,12 @@
 # **INTRODUCTION**
 Here you can find a list of **samples and demos** designed with the main purpose of **teaching Casanova**. By following these samples you will learn how to deal with the following:
 
-* **Casanova Basic & Constructs**
-* **Unity physics with Casanova**
-* **Physic with Casanova**
-* **Collections with Casanova**
-* **Selection with Casanova**
-* **A full demo of all above implemented**
+* **_Casanova Basic & Constructs_**
+* **_Unity physics with Casanova_**
+* **_Physic with Casanova_**
+* **_Collections with Casanova_**
+* **_Selection with Casanova_**
+* **_A full demo of all above implemented_**
 
 [Here](https://github.com/vs-team/casanova-mk2/wiki/Workshop) you could learn the basics of **Casanova** in 2 hours, using the materials that were provided for a previous **Casanova Workshop**.
 
