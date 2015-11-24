@@ -1,15 +1,20 @@
 # Intro
-In this sample we will be using the function called RayCast from Unity, we will be using Bob as test subject.
-On mouse hover Bob would be highlighted, if you click on Bob, Bob would be selected and would start walking straight. An icon would appear above showing Bob is active/selected(with the help of spotlight we indicate that "this" Bob is active), if you click away or select another one of the other Bob then "this" Bob would stop moving. We've modified the scene and terain. The result can be seen in the image below, there's also a run-able version in the section below, have fun!
+In this sample we will be using the **function** called** RayCast** _from_ **Unity**, we will be using Bob as test subject, to try out the **RayCast** function.
+On mouse hover Bob would be highlighted, if you **click** _on_ **Bob**, **Bob** would be **selected** and would start walking straight. An **icon** would appear above **Bob** head, showing **Bob** _is_ **active/selected**(with the help of spotlight we indicate that "this" Bob is active). If you click away or select another one of the other Bob then "this" Bob would stop moving. We've modified the scene and terain. The result can be seen in the image below, there's also a run-able version in the section below. The main **purpose** for this sample is to show how you can _deal_ with **selection** when using **Casanova**, have fun!
 
 ![Bobs](http://home.deds.nl/~skypooh/img/Bob.png)
 
 ## Run-able Version
 You can play the demo at this [link](http://med.hro.nl/abbam/Bob/Web.html).
 
-## Controls 
-The control for Bob and for moving the camera around is listed below:
+# Downloads
+### Source code
+The **Bob - Full Project** can be downloaded [here]()
+### Proxy
+All the **proxy** used in this **project** can be downloaded [here]()
 
+# Controls 
+The **control** for Bob and for moving the camera around is listed below:
 
 **MainCamera - Keyboard**
 * **W**: Look Up
@@ -22,12 +27,13 @@ The control for Bob and for moving the camera around is listed below:
 **Bob - Mouse**
 * **LeftClick**: Able to select Bob.
 
-## Code 
-In this section you could follow the codes written in Casanova with comments assigned to them.
+# Code 
+In this section you could follow the codes written in **Casanova** with comments assigned to them.
 
-
-**World**  
-The World entity is the entry point of our game. It contains a collection of Bobs which will be spawned at the beginning of the game and the main camera for Unity.
+## World  
+The **World entity** is the **entry point** of our game. It contains the following:
+* A collection of Bobs (which will be spawned at the beginning of the game)
+* The main camera for Unity.
 ```C++
 worldEntity World = { 
   bobbies : [Bob]   //Array list of Bob
@@ -40,65 +46,15 @@ worldEntity World = {
     }
 }
 ```
-**UnityBob**  
-In UnityBob there are the properties:IsHit, MouseHover and Selected, which are used in the entity Bob and the code is as follow(note that the following code is written in C#):
-```C++
-//---- RayCasting at Mouse Location clicked.
- public bool IsHit
-{
-  get
-  {
-    //Creates a Raycast and set it to the mouses cursor position in game.
-    Ray ray = Camera.main.ScreenPointToRay(Input.mousePosition);
-    
-    RaycastHit hit;
 
-    //checks if the raycast hits something
-    //(hit is the gameobject that the raycast collided with)
-    if (Physics.Raycast(ray, out hit))
-      //if the hit object is the same as this bob, return true
-      if (this.gameObject.Equals(hit.collider.gameObject))
-        return true;
-      //otherwise it's not this bob return false
-      else
-        return false;
-    //if no Bob was hit at all, return false.
-    else
-      return false;
-  }
-}
-//-------Code for MouseHover
-  public bool MouseHover
-  {
-    get
-    { return mouseHover; }
-    set
-    {
-      if (!selected)//if not selected value is false
-      {
-        mouseHover = value;
-        spotlight.enabled = value;
-      }
-    }
-  }
-//-------Code for Selected
-  public bool Selected
-  {
+## Bob  
+The **Bob entity** contains the rules to manage Bob. The rules which can be found in this entity will decide when:
+* A Bob is selected
+* A Bob is highlighted **_(on Mouse-Over or selected)_**
+* An icon will appears above Bob head **_(when selected)_**
 
-    get
-    {
-      return selected;
-    }
-    set
-    {
-      selected = value;
-      sphere.enabled = value;//Enable icon
-      spotlight.enabled = value;//Lights on
-    }
-  }
-```
-**Bob**  
-The Bob entity contains the rules to manage Bob. The rules which can be found in this entity will decide when a certain Bob is selected or not and as well which Bob would be highlighted on mouse hover or when selected. When a certain Bob is selected then, an icon would appear above it.
+Further detail about **IsHit** can be found in the **proxy**. which be _downloaded_ at the **Download section**.
+
 ```C++
 entity Bob = {
   inherit UnityBob // inherits everything of UnityBob
@@ -141,8 +97,8 @@ entity Bob = {
    }
 }
 ```
-**MainCamera**  
-The MainCamera entity contains the rules to manage the Main Camera in Unity. The rules found in this entity defines the controls for the Main Camera movement and rotation in Unity.
+## MainCamera  
+The **MainCamera entity** contains the **rules** to manage the **Main Camera** in **Unity**. The rules found in this entity defines the controls for the **Main Camera movement** _and_ **Rotation** in **Unity**.
 ```C++
 entity MainCamera = { 
   inherit UnityCamera 
