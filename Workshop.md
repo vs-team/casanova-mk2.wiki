@@ -15,12 +15,12 @@ The materials which are used for this workshop can be downloaded here:
 
 # REQUIREMENTS
 The following can be installed in order to work with Casanova and this is also a guide for a clean installation, to work with Casanova and Unity Engine.
-* Unity 5.2.0f3
+* Unity 
 * F# Tools 4.0 (FSharpBundle)
 * **_Optional*_** Microsoft Visual Studio
 
-## Step 1 - Installing Unity5.2.0f3:
-At the following link [Unity 5](https://unity3d.com/get-unity/download/archive) we can download the download assistant for Unity. 
+## Step 1 - Installing Unity:
+At the following link [Unity](https://unity3d.com/get-unity/download/archive) we can download the download assistant for Unity. We are currently using Unity 5.2.0, any version still works, it's up to you!
 
 
 ![Unity Download Assistant](http://home.deds.nl/~skypooh/img/UnityInstaller2.PNG)
