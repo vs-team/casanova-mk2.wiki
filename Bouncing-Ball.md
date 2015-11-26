@@ -17,18 +17,16 @@ The controls for shooting a bouncing ball, moving the camera and camera pointer 
 
 
 **Camera**
-* **_W_**_:Forward_  
-* **_S_**_:Backward_  
-* **_A_**_:Left_  
-* **_D_**_:Right_  
-* **_E_**_:Up_
-* **_Q_**_:Down_
-* **_Mouse_**_:Pointer_
-
+* **W**:Forward
+* **S**:Backward
+* **A**:Left
+* **D**:Right
+* **E**:Up
+* **Q**:Down
+* **Mouse**:Pointer
 
 **Shoot a Bouncing Ball**
 * **Space**:Shoot
-
 
 # Code 
 In this section you could follow the codes written in **Casanova** with comments assigned to them.
