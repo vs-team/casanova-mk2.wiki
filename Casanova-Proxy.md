@@ -55,7 +55,7 @@ Before moving to **Casanova**, we need to add to add a **static method** that fi
 
     1. **Searches** for a **GameObject** called “MyCube”, among all possible objects in the Scene
 
-    2. **Selects** and returns the component, among all possible components in the **selected gameObject**, whose type is **UnityMyCube** (Not that we added **UnityMyCube** as a component to **MyCube** in step 1). The returned **component** is now able to **interact** with the **position of MyCube**
+    2. **Selects** and returns the component, among all possible components in the **selected gameObject**, whose type is **UnityMyCube** (Note that we added **UnityMyCube** as a component to **MyCube** in step 1). The returned **component** is now able to **interact** with the **position of MyCube**
 
 
 Now we will show you how to write a simple line to manipulate the Position of MyCube with Casanova.
