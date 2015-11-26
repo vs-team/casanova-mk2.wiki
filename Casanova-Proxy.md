@@ -43,7 +43,13 @@ In the next step we will show you how to **manipulate MyCube Position** with use
 Before moving to **Casanova**, we need to add to add a **static method** that finds and returns **MyCube** from the **Unity Scene** (remember that we are hiding Unity library under a logical interface).
 
 ### Find()
-![Static Find method](http://home.deds.nl/~skypooh/img/UnityMyCubeFind.PNG)
+```C++
+  public static UnityMyCube Find()
+  {
+    return GameObject.Find("/MyCube").GetComponent<UnityMyCube>();
+  }
+```
+
 
 * **Find()** does the following:
 
