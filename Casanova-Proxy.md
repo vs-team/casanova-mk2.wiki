@@ -4,15 +4,14 @@ Here we will describe how the **proxy** of **Casanova** works. Before introducin
 # Proxy
 The **proxy** we will be using in this introduction is named **UnityMyCube**. By **proxy** we mean that we will attach the **connection string** between the **Cube Logic** in **Casanova** and **MyCube** **GameObject** in **Unity**. **UnityMyCube** serves as a **connection** where **Casanova** is able to **interact** with **MyCube** through the connection that **UnityMyCube** lays.
 
-
 ![Proxy](http://home.deds.nl/~skypooh/img/ProxyCasanova.PNG)
 
 Since **Unity** is based on **Components**. Every **entity** in unity implements a series of **components** that specify some **properties** of the **entity**. Every entity in unity got one transform component. **MyCube** is the **gameObject** itself, the **proxy** is named **UnityMyCube** (which will also resemble a **component!**). The **root** for all **components** of an **entity** is called **gameObject**. So the structure would look as follow.
 
 ![Proxy](http://home.deds.nl/~skypooh/img/UnityComponents.PNG)
 
-# Casanova Proxy – Moving, Finding and Instantiating MyCube
-In this section we will provide you with a sample code to **move**, **find** and **instantiate** **MyCube** with use of **Casanova proxy (UnityMyCube)**. This is done by the following the steps below.
+# Casanova Proxy – Finding and Moving MyCube
+In this section we will provide you with a sample code to **move** and **find** **MyCube** with use of **Casanova proxy (UnityMyCube)**. This is done by the following the steps below.
 
 ## Moving MyCube – Attaching the proxy (1)
 For **moving** a **cube** using **Casanova**, we must first **add** the **proxy** as a **component** to the **gameObject**. This is done by the following steps:
@@ -52,8 +51,39 @@ Before moving to **Casanova**, we need to add to add a **static method** that fi
 
     2. **Selects** and returns the component, among all possible components in the **selected gameObject**, whose type is **UnityMyCube** (Not that we added **UnityMyCube** as a component to **MyCube** in step 1). The returned **component** is now able to **interact** with the **position of MyCube**
 
-### Instantiate()
+
+Now we will show you how to write a simple line to manipulate the Position of MyCube with Casanova.
+
+### Moving MyCube – Casanova (4)
+We will now provide a sample code for a moving cube in Casanova, using the **Find()** method.
+
+* Inside the Asset folder, open **World.cnv**
+
+* And **copy** the following inside (overwriting what’s already inside starting from **worldEntity**):
+
+```C++
+worldEntity World = {
+  Cube       : Cube
+  Create() = 
+    { Cube = Cube.Create() }
+}
+
+entity Cube = {
+  inherit UnityMyCube
+  rule Position = yield Position + new Vector3(0.05f, 0.0f, 0.0f)
+  Create() =
+    { UnityMyCube = UnityMyCube.Find() }
+}
+```
+
+In the following image you can follow the way the **proxy** interacts with the Transform component. The proxy sends the Logic to gameObject, gameObject updates the **Transform** with the** Casanova proxy logic** (note that we made a property called Position in UnityMyCube, which sets and gets the transform.position of the gameObject it’s attached to).
+
+![Casanova Proxy Interaction](http://home.deds.nl/~skypooh/img/CasanovaProxyInteraction.PNG)
+
+### Extra - Instantiating (5)
 In case we’re using **prefabs**, we need to add to add a **static method** that **creates and returns** **MyCube** from the **Unity Scene**.
+
+### Instantiate()
 
 ![Static Instantiate method](http://home.deds.nl/~skypooh/img/UnityMyCubeInstantiate.PNG)
 
@@ -63,21 +93,18 @@ In case we’re using **prefabs**, we need to add to add a **static method** tha
 
     2. **Upon instantiate**, **returns** the **component**, among all possible components in the **created gameObject**, whose type is **UnityMyCube**. The **returned component** is now able to interact with the position of MyCube
 
-Now we will show you how to write a simple line to manipulate the Position of MyCube with Casanova.
+Then your **World.cnv** file should look like this:
+```C++
+worldEntity World = {
+  Cube       : Cube
+  Create() = 
+    { Cube = Cube.Create() }
+}
 
-### Moving MyCube – Casanova (4)
-We will now provide a sample code for a moving cube in Casanova, using the **Find()** method.
-
-* Inside the Asset folder, open **World.cnv**
-
-* And copy the following inside (overwriting what’s already inside):
-
-[block code]
-
-
-In the following image you can follow the way the **proxy** interacts with the Transform component. The proxy sends the Logic to gameObject, gameObject updates the **Transform** with the** Casanova proxy logic** (note that we made a property called Position in UnityMyCube, which sets and gets the transform.position of the gameObject it’s attached to).
-
-![Casanova Proxy Interaction](http://home.deds.nl/~skypooh/img/CasanovaProxyInteraction.PNG)
-
-
-**Under construction!**
+entity Cube = {
+  inherit UnityMyCube
+  rule Position = yield Position + new Vector3(0.05f, 0.0f, 0.0f)
+  Create() =
+    { UnityMyCube = UnityMyCube.Instantiate() }
+}
+```
