@@ -7,7 +7,7 @@ The **proxy** we will be using in this introduction is named **UnityMyCube**. By
 
 ![Proxy](http://home.deds.nl/~skypooh/img/ProxyCasanova.PNG)
 
-Since **Unity** is _based_ on **Components**. _Every_ **entity** in unity implements a series of **components** that specify some **properties** of the **entity**. Every entity in unity got one transform component. **MyCube** is the **gameObject** itself, the **proxy** is named **UnityMyCube** (which will also resemble a **component!**). The **root** for all **components** of an **entity** is called **gameObject**. So the structure would look as follow.
+Since **Unity** is based on **Components**. Every **entity** in unity implements a series of **components** that specify some **properties** of the **entity**. Every entity in unity got one transform component. **MyCube** is the **gameObject** itself, the **proxy** is named **UnityMyCube** (which will also resemble a **component!**). The **root** for all **components** of an **entity** is called **gameObject**. So the structure would look as follow.
 
 ![Proxy](http://home.deds.nl/~skypooh/img/UnityComponents.PNG)
 
@@ -17,21 +17,24 @@ In this section we will provide you with a sample code to **move**, **find** and
 ## Moving MyCube – Attaching the proxy (1)
 For **moving** a **cube** using **Casanova**, we must first **add** the **proxy** as a **component** to the **gameObject**. This is done by the following steps:
 
-* _Click on **MyCube** and on the Inspector windows click on **Add Component->New Script**_
-* _Name the script **UnityMyCube** and make sure that the language is C#_
+* Click on **MyCube** and on the Inspector windows click on **Add Component->New Script**
+
+* Name the script **UnityMyCube** and make sure that the language is C#
 
 ![Attaching the proxy](http://home.deds.nl/~skypooh/img/AddingScript.PNG)
 
 ## Moving MyCube – UnityMyCube.Position (2)
 Now we need to make the **proxy** able to get the **position** of **MyCube** to use it later in **Casanova**, and at the same time we want to hide the complexity Unity library.
 
-* _Double click the just created **script** in **Unity** (At the Project tab, click **Assets** and **UnityMyCube.cs** script will be visible). Visual studio should appear_
-* _On Visual studio open the tab **View** and then click on **Solution Explorer**, then on the solution explorer follow the tree solution:  **Solution ‘MyFirstSample’(projects) -> MyFirstSample.CSharp-> Assets-> UnityCube.cs**_
-* _The windows that just opened is called **code inspector**_
+* Double click the just created **script** in **Unity** (At the Project tab, click **Assets** and **UnityMyCube.cs** script will be visible). Visual studio should appear
+
+* On Visual studio open the tab **View** and then click on **Solution Explorer**, then on the solution explorer follow the tree solution:  **Solution ‘MyFirstSample’(projects) -> MyFirstSample.CSharp-> Assets-> UnityCube.cs**
+
+* The windows that just opened is called **code inspector**
 
 ![Code inspector](http://home.deds.nl/~skypooh/img/UnityMyCubeInspector.PNG)
 
-* _In the **code inspector** of **UnityMyCube** add a **property** named **Position** of **type Vector3**, which **sets** and **gets** the **position** of the **transform component** of **MyCube**_
+* In the **code inspector** of **UnityMyCube** add a **property** named **Position** of **type Vector3**, which **sets** and **gets** the **position** of the **transform component** of **MyCube**
 
 ![Position property in proxy](http://home.deds.nl/~skypooh/img/UnityMyCubePosition.PNG)
 
@@ -44,8 +47,10 @@ Before moving to **Casanova**, we need to add to add a **static method** that fi
 ![Static Find method](http://home.deds.nl/~skypooh/img/UnityMyCubeFind.PNG)
 
 * **Find()** does the following:
-    1. _**Searches** for a **GameObject** called “MyCube”, among all possible objects in the Scene_
-    2. _**Selects** and returns the component, among all possible components in the **selected gameObject**, whose type is **UnityMyCube** (Not that we added **UnityMyCube** as a component to **MyCube** in step 1). The returned **component** is now able to **interact** with the **position of MyCube**_
+
+    1. **Searches** for a **GameObject** called “MyCube”, among all possible objects in the Scene
+
+    2. **Selects** and returns the component, among all possible components in the **selected gameObject**, whose type is **UnityMyCube** (Not that we added **UnityMyCube** as a component to **MyCube** in step 1). The returned **component** is now able to **interact** with the **position of MyCube**
 
 ### Instantiate()
 In case we’re using **prefabs**, we need to add to add a **static method** that **creates and returns** **MyCube** from the **Unity Scene**.
@@ -53,7 +58,9 @@ In case we’re using **prefabs**, we need to add to add a **static method** tha
 ![Static Instantiate method](http://home.deds.nl/~skypooh/img/UnityMyCubeInstantiate.PNG)
 
 * **Instantiate()** does the following:
-    1. _**Creates** a **GameObject** called “MyCube” by **loading** the _prefab_ from the folder called “**Resources**”_
+
+    1. **Creates** a **GameObject** called “MyCube” by **loading** the _prefab_ from the folder called “**Resources**”
+
     2. **Upon instantiate**, **returns** the **component**, among all possible components in the **created gameObject**, whose type is **UnityMyCube**. The **returned component** is now able to interact with the position of MyCube
 
 Now we will show you how to write a simple line to manipulate the Position of MyCube with Casanova.
@@ -62,6 +69,7 @@ Now we will show you how to write a simple line to manipulate the Position of My
 We will now provide a sample code for a moving cube in Casanova, using the **Find()** method.
 
 * Inside the Asset folder, open **World.cnv**
+
 * And copy the following inside (overwriting what’s already inside):
 
 [block code]
