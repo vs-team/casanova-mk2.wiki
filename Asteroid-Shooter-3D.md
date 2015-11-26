@@ -1,14 +1,19 @@
 # Intro
-In this sample we tried implementing the Asteroid Shooter in 3D aspect. The scene have been modified in Unity, with use of Casanova 2 we've modified every behaviour of the gamebojects. We've also implemented a GUI to make the game more user friendly. A link to a playable web-version can be found in the next section below, have fun!
+In this sample we tried implementing the **Asteroid Shooter** in **3D aspect**. The scene have been modified in Unity, with use of Casanova we've modified every behaviour of the gamebojects. We've also implemented a **GUI** to make the game more user friendly. A link to a playable web-version can be found in the next section below, have fun!
 
 ![AsteroidShooter3D](http://home.deds.nl/~skypooh/img/AsteroidShooter3D.png)
 
 ## Run-able Version
 You can play the demo at this link: [Asteroid Shooter 3D](http://med.hro.nl/abbam/Asteroid%20Shooter3D/Web.html)
 
-## Controls 
-The controls for Asteroid Shooter 3D is listed below:
+# Downloads
+### Source code
+The **Asteroid Shooter 3D - Full Project** can be downloaded [here]()
+### Proxy
+All the **proxy** used in this **project** can be downloaded [here]()
 
+# Controls 
+The controls for **Asteroid Shooter 3D** is listed below:
 
 **Space Shooter**
 * **Mouse**:GUI Navigation
@@ -18,11 +23,11 @@ The controls for Asteroid Shooter 3D is listed below:
 * **S**:Moves down
 * **Space**:Shoots Beam
 
-## Code 
-In this section you could follow the codes written in Casanova with comments assigned to them. Note that we've used the same model and controls for the Ship as the ones in the first tutorial for the Space Ship.
+# Code 
+In this section you could follow the codes written in **Casanova** with comments assigned to them. Note that we've used the **same model** and controls for the **Ship** as the ones in the first tutorial for the **Space Ship**.
 
-**World**  
-The World entity is the entry point of our game. It contains the following:  
+##World  
+The **World entity** is the **entry point** of our game. It contains the following:  
 * A Ship
 * A UnityParticleSystem
 * A list of Asteroid
@@ -210,8 +215,8 @@ worldEntity World = {
 }  
 ```
 
-**Asteroid**  
-The Asteroid entity manages the rules for the Asteroid. The Asteroid entity contains the following:
+##Asteroid
+The **Asteroid entity** manages the rules for the Asteroid. The Asteroid entity contains the following:
 * Rule that defines the Position of the Asteroid
 * Rule that defines the Rotation of the Asteroid based on a Random number
 * Rule that defines when the Asteroid is Destroyed
@@ -324,8 +329,8 @@ entity Asteroid = {
 }
 ```
 
-**Beam**  
-The Beam entity manages the rules for the Beam. The Beam entity contains the following:
+## Beam
+The **Beam entity** manages the rules for the Beam. The **Beam entity** contains the following:
 * Rule that defines the Position/Velocity of the Beam
 * Rule that defines when the Beam is Destroyed
 
@@ -366,8 +371,8 @@ entity Beam = {
 }
 ```
 
-**Explosion**  
-The Explosion entity manages the rules for the Explosion. The Explosion entity contains the following:
+## Explosion  
+The **Explosion entity** manages the rules for the Explosion. The **Explosion entity** contains the following:
 * Rule that defines when the Explosion is Destroyed
 * Takes as argument the position where the Explosion will be spawned.
 
@@ -396,8 +401,8 @@ entity Explosion = {
 }
 ```
 
-**ShipExplosion**  
-The ShipExplosion entity manages the rules for the ShipExplosion. The ShipExplosion entity contains the following:
+## ShipExplosion 
+The **ShipExplosion entity** manages the rules for the ShipExplosion. The **ShipExplosion entity** contains the following:
 * Rule that defines when the ShipExplosion is Destroyed
 * Takes as argument the position where the ShipExplosion will be spawned.
 
@@ -425,8 +430,8 @@ entity ShipExplosion = {
 }
 ```
 
-**MainCamera**  
-The MainCamera entity manages the rules for the MainCamera. The MainCamera entity contains the following:
+## MainCamera
+The **MainCamera** entity manages the rules for the MainCamera. The **MainCamera entity** contains the following:
 * Rule that defines the rotation for the camera
 * Rule that defines when the MainCamera will shake and the amount of shakingtime
 * Takes as argument the position where the Camera is.
