@@ -1,5 +1,5 @@
 # Intro
-In this sample we will be presenting a **flock of boids** whom will always seek and follow the leader. Apart from following the leader, they will always try to stay together as a group **(Cohesion)** and also try to not get to close to each other keeping a distance **(Separation)**. We've modified the scene and added some circle's to test the **behaviors** of the **flock** and we've also added controls so you could move the leader of the boids. The result can be seen in the image below, there's also a run-able version in the section below. The main **purpose** of this sample is to learn how to _deal_ with **collections** in **Casanova**. An experiment for **Flocking** using a leader has been used as an example, which we now have a **collection** _of_ **boids** which will **Seek** the leader, have fun!
+In this sample we will be presenting a **flock of boids** whom will always seek and follow the leader. Apart from following the leader, they will always try to stay together as a group **(Cohesion)** and also try to not get to close to each other keeping a distance **(Separation)**. We've modified the scene and added some circle's to test the **behaviors** of the **flock** and we've also added controls so you could move the leader of the boids. The result can be seen in the image below, there's also a run-able version in the section below. The main **purpose** of this sample is to learn how to deal with **collections** in **Casanova**. An experiment for **Flocking** using a leader has been used as an example, which we now have a **collection** of **boids** which will **Seek** the leader, have fun!
 
 ![Flocking](http://home.deds.nl/~skypooh/img/Flocking.png)
 
@@ -16,19 +16,19 @@ All the **proxy** used in this **project** can be downloaded [here]()
 The **control** to move the Boid leader around is listed below:
 
 **Movement**
-* **_W_**_:Move Up_  
-* **_S_**_:Move Down_  
-* **_A_**_:Move Left_  
-* **_D_**_:Move Right_
+* **W**:Move Up
+* **S**:Move Down 
+* **A**:Move Left
+* **D**:Move Right
 
 # Code 
 In this section you could follow the codes written in **Casanova** with comments assigned to them.
 
 ## World
 The **World entity** is the **entry point** of our game. It contains the following:
-* _A Boid leader_
-* _A collection of Boids_ 
-* _A collection of circles which will be spawned at the beginning of the game_
+* A Boid leader
+* A collection of Boids
+* A collection of circles which will be spawned at the beginning of the game
 ```C++
 worldEntity World = {
 
@@ -53,10 +53,10 @@ worldEntity World = {
 ```
 ## Boid  
 The **Boid entity** contains all the rules that will be applied to the boid such as:  
-* _Seek_  
-* _Cohesion_  
-* _Separation_
-* _Acceleration_
+* Seek
+* Cohesion
+* Separation
+* Acceleration
 
 For further detailed information you could follow the comments through the code below.
 ```C++
@@ -249,7 +249,7 @@ entity Boid = {
 }
 ```
 ## BoidLeader  
-The **BoidLeader entity** will contain the rules that will be applied to the boid leader. The **main camera** _in_ **Unity** will **follow** the **boid leader** position since it's also **affected** by these **rules**. The controls for the leader is also applied in this entity.
+The **BoidLeader entity** will contain the rules that will be applied to the boid leader. The **main camera** in **Unity** will **follow** the **boid leader** position since it's also **affected** by these **rules**. The controls for the leader is also applied in this entity.
 ```C++
 entity BoidLeader = {
   inherit UnityBoidLeader
@@ -301,7 +301,7 @@ entity BoidLeader = {
 }
 ```
 ## Sphere  
-The **Sphere entity** will contain the **rules** that will be _applied_ to the **Rotation** of the sphere. 
+The **Sphere entity** will contain the **rules** that will be applied to the **Rotation** of the sphere. 
 ```C++
 entity Sphere = {
   inherit UnitySphere
