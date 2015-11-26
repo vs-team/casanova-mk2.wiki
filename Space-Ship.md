@@ -6,10 +6,11 @@ While moving through out the universe the environment would also move along with
 
 ## Run-able Version
 You can play the demo at this [link](http://med.hro.nl/abbam/SpaceShip/tmp.html).
-
 # Downloads
+
 ### Source code
 The **Space Ship - Full Project** can be downloaded [here]()
+
 ### Proxy
 All the **proxy** used in this **project** can be downloaded [here]()
 
@@ -17,22 +18,18 @@ All the **proxy** used in this **project** can be downloaded [here]()
 The controls for **Space Ship** is listed below:
 
 **Space Ship**
-
-* **_W_**_:Forward_
-* **_S_**_:Backward_
-* **_A_**_:Left_
-* **_D_**_:Right_
-* **_X_**_:Forward Boost_
+* **W**:Forward
+* **S**:Backward
+* **A**:Left
+* **D**:Right
+* **X**:Forward Boost
 
 # Code 
 In this section you could follow the codes written in **Casanova** with comments assigned to them.
-
 ## World
 The **World entity** is the **entry point** of our game. It contains the following:
-
-* _A Ship_
-* _The star field (UnityParticleSystem)_
-
+* A Ship
+* The star field (UnityParticleSystem)
 ```C++
 worldEntity World = 
 {
@@ -58,15 +55,12 @@ worldEntity World =
     }
 }
 ```
-
-
 ## Ship
 The **Ship entity** contains 2 **engines** and manages the **rules** for these engines, the engines are as follow:
-* _FrontEngine_
-* _SideEngine_
+* FrontEngine
+* SideEngine
   
 The **rule** that updates **Rotation and Position** of the ship, depends on the **stage** of the **ship engines**.
-
 ```C++
 entity Ship =
   {
@@ -109,15 +103,13 @@ entity Ship =
       }
   }
 ```
-
 ## Engine
 The **Engine entity** contains the following:
-* _A Controller that contains the keys pressed, with the Velocity and Rotation factor that follows up when pressed_
-* _An option of keys you can press_
-* _Rule that will define the Velocity_
-* _Rule that will define the Rotation_
-* _Rule that control the state of the engine_
-
+* A Controller that contains the keys pressed, with the Velocity and Rotation factor that follows up when pressed
+* An option of keys you can press
+* Rule that will define the Velocity
+* Rule that will define the Rotation
+* Rule that control the state of the engine
 ```C++
 //Entity Engine
 entity Engine =
