@@ -88,7 +88,7 @@ entity MainCamera = {
 
 ```
 ## SnowFlake
-The **SnowFlake entity** will manage the **rules** that will be applied to the SnowFlake that will be added to Unity, the rules defines the **behaviour** of _each_ **SnowFlake** on the field. The SnowFlake also uses the MainCamera position so that it will always **spawn** more **SnowFlake** _around_ the **MainCamera(Position)**. More detailed information is added in the comment section through out the code below.
+The **SnowFlake entity** will manage the **rules** that will be applied to the SnowFlake that will be added to Unity, the rules defines the **behaviour** of each **SnowFlake** on the field. The SnowFlake also uses the MainCamera position so that it will always **spawn** more **SnowFlake** around the **MainCamera(Position)**. More detailed information is added in the comment section through out the code below.
 ```C++
 entity SnowFlake = {
   inherit UnitySnowFlake //inherit everything of UnitySnowFlake
