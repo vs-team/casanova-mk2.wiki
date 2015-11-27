@@ -1,5 +1,5 @@
 ***
-/ ***[Home](https://github.com/vs-team/casanova-mk2/wiki/Home-Casanova)***
+/ ***[Home](https://github.com/vs-team/casanova-mk2/wiki/Home)***
 ***
 
 # **INTRODUCTION**
