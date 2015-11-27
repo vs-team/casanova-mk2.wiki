@@ -1,5 +1,4 @@
-***[[WORKSHOP MATERIALS](https://github.com/vs-team/casanova-mk2/wiki/Workshop)]***
-
+# Casanova 
 The Casanova language is a programming language designed around games<sup>1</sup>. 
 
 The language is oriented towards:
@@ -12,7 +11,7 @@ We are committed on further improving Casanova. Our main research focus is netwo
 
 Casanova fully supports Unity. This means that games built with Casanova run on all Unity supported platform such as Android, iOS, the webplayer, etc..
 
-Casanova has been used for a series of [samples and games](https://github.com/vs-team/casanova-mk2/wiki/Casanova-Samples-and-Demos-Tutorials).
+Casanova has been used for a series of [samples and games](https://github.com/vs-team/casanova-mk2/wiki/Casanova-Samples-and-Demos-Tutorials). Additional materials can be found here: ***[[WORKSHOP MATERIALS](https://github.com/vs-team/casanova-mk2/wiki/Workshop)]***
 
 The language is a research project based on [Giuseppe Maggiore](https://github.com/vs-team/casanova-mk2/tree/master/PhD%20Thesis%20Giuseppe)'s, [Mohamed Abbadi](https://github.com/vs-team/casanova-mk2/tree/master/PhD%20Thesis%20Mohamed)'s, and Francesco Di Giacomo's PhD work. There are various [papers](https://github.com/vs-team/casanova-mk2/tree/master/Papers) written about it.
 
