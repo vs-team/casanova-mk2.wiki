@@ -34,5 +34,5 @@ Here below you will find a list of **samples and demos**. These samples have bee
 It is **important!** that you understand the way the **Casanova proxy** works before starting with the samples, [here](https://github.com/vs-team/casanova-mk2/wiki/Casanova-Proxy) you could follow a detailed explanation regarding the **Casanova proxy**.  
 
 # **REQUIREMENTS**
-The **requirements** can be found [here](https://github.com/vs-team/casanova-mk2/wiki/Workshop).
+The **requirements** can be found [here](https://github.com/vs-team/casanova-mk2/wiki/Workshop#requirements).
 ***
