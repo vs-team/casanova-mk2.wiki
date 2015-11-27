@@ -1,3 +1,6 @@
+***
+/ ***[Back](https://github.com/vs-team/casanova-mk2/wiki/Casanova-Samples-and-Demos)***
+***
 # Intro
 In this sample we will be using the **function** called **Ray Cast** from **Unity**, we will be using Bob as test subject, to try out the **Ray Cast** function.
 On mouse hover Bob would be highlighted, if you **click** on **Bob**, **Bob** would be **selected** and would start walking straight. An **icon** would appear above **Bob** head, showing **Bob** is **active/selected**(with the help of spotlight we indicate that "this" Bob is active). If you click away or select another one of the other Bob then "this" Bob would stop moving. We've modified the scene and terrain. The result can be seen in the image below, there's also a run-able version in the section below. The main **purpose** for this sample is to show how you can deal with **selection** when using **Casanova**, have fun!
