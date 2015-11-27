@@ -12,10 +12,10 @@ You can play the demo at this [link](http://med.hro.nl/abbam/SpaceShip/tmp.html)
 # Downloads
 
 ### Source code
-The **Space Ship - Full Project** can be downloaded [here]()
+The **Space Ship - Full Project** can be downloaded [here](http://med.hro.nl/abbam/SpaceShip/Full%20Project%20Casanova%20-%20Space%20Ship.rar)
 
 ### Proxy
-All the **proxy** used in this **project** can be downloaded [here]()
+All the **proxy** used in this **project** can be downloaded [here](http://med.hro.nl/abbam/SpaceShip/Proxy%20Used%20-%20Space%20Ship.rar)
 
 # Controls 
 The controls for **Space Ship** is listed below:
