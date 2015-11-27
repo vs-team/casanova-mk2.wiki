@@ -12,9 +12,9 @@ You can play the demo at this [link](http://med.hro.nl/abbam/Bob/Web.html).
 
 # Downloads
 ### Source code
-The **Bob - Full Project** can be downloaded [here]()
+The **Bob - Full Project** can be downloaded [here](http://med.hro.nl/abbam/Bob/Full%20Project%20Casanova%20-%20Bob.rar)
 ### Proxy
-All the **proxy** used in this **project** can be downloaded [here]()
+All the **proxy** used in this **project** can be downloaded [here](http://med.hro.nl/abbam/Bob/Proxy%20Used%20-%20Bob.rar)
 
 # Controls 
 The **control** for Bob and for moving the camera around is listed below:
