@@ -42,7 +42,7 @@ The **World entity** is the **entry point** of our game. It contains the followi
 
 ```C++
 worldEntity World = {
-  // Fieldname and Type that will be assigned 
+
   Ship                    : Ship
   UnityParticleSystem     : UnityParticleSystem
   Asteroids               : [Asteroid]
@@ -56,7 +56,7 @@ worldEntity World = {
   Camera                  : MainCamera
   ScoreCounter            : UnityScore
   LifeCounter             : UnityLifeBar
-
+  
   //rule that defines when the game is over.
   rule LifeCounter.GameOver =
     //wait until there's no more life left
@@ -79,7 +79,6 @@ worldEntity World = {
     //Life is remove 1 life from player
     yield LifeCounter.Life - CollidingAsteroidsShip.Count
 
-  //--------------ShipExplosions Section------------
   //This rule will filters the ShipExplosions that are destroyed
   rule ShipExplosions = 
     yield
@@ -106,7 +105,6 @@ worldEntity World = {
       //else no ShipExplosions was made, list remains the same .
       yield ShipExplosions
 
-  //--------------Explosions Section------------
   //This rule will filters the Explosions that are destroyed
   rule Explosions = 
     yield
@@ -133,7 +131,6 @@ worldEntity World = {
       //else no explosion was made, list remains the same.
       yield Explosions
 
-  //--------------Beams Section------------
   //This rule will instantiate a beam when space is pressed and,
   //Adds it to the BEams list
   rule Beams = 
@@ -149,7 +146,6 @@ worldEntity World = {
         where (not b.Destroyed) 
         select b]    
 
-  //--------------Asteroids Section------------
   //This rule will spawn Asteroid each 0.00005 Seconds.
   rule Asteroids =
     // wait for 0.00005 seconds
@@ -167,7 +163,6 @@ worldEntity World = {
         where (not a.Destroyed) 
         select a]
 
-  //--------------Colliding Section------------
   //This rule will gather all Asteroid and beam that's about to collide
   rule CollidingAsteroidsProjectile = 
     yield [for b in Beams do //for each beam in Beams
@@ -186,7 +181,6 @@ worldEntity World = {
            //Select ship , asteroid.
            select (ship, a)]
 
-  //--------------ParticleSystem Section------------
   // The ParticleSystem speed  is based on the VelocityFactor of the frontEngine
   rule UnityParticleSystem.Speed =
     // If the ship isn't moving the particle speed remains 10 
