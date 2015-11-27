@@ -1,3 +1,6 @@
+***
+/ ***[Back](https://github.com/vs-team/casanova-mk2/wiki/Casanova-Samples-and-Demos)***
+***
 # Intro
 In this sample we will be presenting a **flock of boids** whom will always seek and follow the leader. Apart from following the leader, they will always try to stay together as a group **(Cohesion)** and also try to not get to close to each other keeping a distance **(Separation)**. We've modified the scene and added some circle's to test the **behaviors** of the **flock** and we've also added controls so you could move the leader of the boids. The result can be seen in the image below, there's also a run-able version in the section below. The main **purpose** of this sample is to learn how to deal with **collections** in **Casanova**. An experiment for **Flocking** using a leader has been used as an example, which we now have a **collection** of **boids** which will **Seek** the leader, have fun!
 
