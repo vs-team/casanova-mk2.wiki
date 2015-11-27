@@ -11,9 +11,9 @@ You can play the demo at this link: [Asteroid Shooter 3D](http://med.hro.nl/abba
 
 # Downloads
 ### Source code
-The **Asteroid Shooter 3D - Full Project** can be downloaded [here]()
+The **Asteroid Shooter 3D - Full Project** can be downloaded [here](http://med.hro.nl/abbam/Asteroid%20Shooter3D/Full%20Project%20Casanova%20-%20Asteroid%20Shooter%203D.rar)
 ### Proxy
-All the **proxy** used in this **project** can be downloaded [here]()
+All the **proxy** used in this **project** can be downloaded [here](http://med.hro.nl/abbam/Asteroid%20Shooter3D/Proxy%20Used%20-%20Asteroid%20Shooter%203D.rar)
 
 # Controls 
 The controls for **Asteroid Shooter 3D** is listed below:
