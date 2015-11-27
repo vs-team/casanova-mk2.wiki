@@ -11,9 +11,9 @@ You can play the demo at this [link](http://med.hro.nl/abbam/Flocking/Web.html).
 
 # Downloads
 ### Source code
-The **Flocking - Full Project** can be downloaded [here]()
+The **Flocking - Full Project** can be downloaded [here](http://med.hro.nl/abbam/Flocking/Full%20Project%20Casanova%20-%20Flocking.rar)
 ### Proxy
-All the **proxy** used in this **project** can be downloaded [here]()
+All the **proxy** used in this **project** can be downloaded [here](http://med.hro.nl/abbam/Flocking/Proxy%20Used%20-%20Flocking.rar)
 
 # Controls 
 The **control** to move the Boid leader around is listed below:
