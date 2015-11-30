@@ -112,9 +112,9 @@ In case we’re using **prefabs**, we need to add to add a **static method** tha
   }
 ```
 
-    1. **Creates** a **GameObject** called “MyCube” by **loading** the _prefab_ from the folder called “**Resources**”
+   1. **Creates** a **GameObject** called “MyCube” by **loading** the _prefab_ from the folder called “**Resources**”
 
-    2. **Upon instantiate**, **returns** the **component**, among all possible components in the **created gameObject**, whose type is **UnityMyCube**. The **returned component** is now able to interact with the position of MyCube
+   2. **Upon instantiate**, **returns** the **component**, among all possible components in the **created gameObject**, whose type is **UnityMyCube**. The **returned component** is now able to interact with the position of MyCube
 
 Then your **World.cnv** file should look like this:
 ```C++
