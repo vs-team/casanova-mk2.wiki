@@ -53,7 +53,7 @@ Before moving to **Casanova**, we need to add to add a **static method** that fi
 
 * **Find()** does the following:
 
-```C#
+```C++
   public static UnityMyCube Find()
   {
     return GameObject.Find("/MyCube").GetComponent<UnityMyCube>();
@@ -102,7 +102,7 @@ In case we’re using **prefabs**, we need to add to add a **static method** tha
 
 * **Instantiate()** does the following:
 
-```C#
+```C++
   public static UnityMyCube Instantiate()
   {
     var _object = GameObject.Instantiate(Resources.Load("MyCube"), 
