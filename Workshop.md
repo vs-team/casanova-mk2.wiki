@@ -1,7 +1,8 @@
 ***
 | ***[Home](https://github.com/vs-team/casanova-mk2/wiki/Home)*** | 
-***[Casanova Proxy](https://github.com/vs-team/casanova-mk2/wiki/Casanova Proxy)*** | 
-***[Demos and Samples](https://github.com/vs-team/casanova-mk2/wiki/Casanova Samples and Demos)*** 
+***[Demos and Samples](https://github.com/vs-team/casanova-mk2/wiki/Casanova Samples and Demos)*** |
+***[Casanova Proxy](https://github.com/vs-team/casanova-mk2/wiki/Casanova Proxy)***
+
 ***
 # Casanova Workshop
 Here we will find everything needed to follow the Casanova Workshop.
