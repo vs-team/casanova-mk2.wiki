@@ -1,5 +1,7 @@
 ***
-/ ***[Back](https://github.com/vs-team/casanova-mk2/wiki/Casanova-Samples-and-Demos)***
+| ***[Home](https://github.com/vs-team/casanova-mk2/wiki/Home)*** | 
+***[Workshop-Materials](https://github.com/vs-team/casanova-mk2/wiki/Workshop)*** | 
+***[Demos and Samples](https://github.com/vs-team/casanova-mk2/wiki/Casanova Samples and Demos)*** 
 ***
 # Introduction
 Here we will describe how the **proxy** of **Casanova** works. Before introducing the **Casanova Proxy**, if you don’t understand the relationship between **Components** and **gameObjects**, read the [Components](http://docs.unity3d.com/Manual/TheGameObject-ComponentRelationship.html) and [gameObjects](http://docs.unity3d.com/Manual/GameObjects.html) page first. [Here](http://docs.unity3d.com/Manual/UsingComponents.html) you can find additional information about using **Components**. In the end we will supply you with possible ways to write your own **proxy** in **Casanova** for **finding** and **instantiating** **gameObjects** in **Unity**. Code to **manipulate** the **transform** of a **gameObject** with use of **Casanova proxy** will also be provided.
@@ -46,19 +48,21 @@ In the next step we will show you how to **manipulate MyCube Position** with use
 Before moving to **Casanova**, we need to add to add a **static method** that finds and returns **MyCube** from the **Unity Scene** (remember that we are hiding Unity library under a logical interface).
 
 ### Find()
-```C++
+
+![Static Find method](http://home.deds.nl/~skypooh/img/UnityMyCubeFind.PNG)
+
+* **Find()** does the following:
+
+```C#
   public static UnityMyCube Find()
   {
     return GameObject.Find("/MyCube").GetComponent<UnityMyCube>();
   }
 ```
 
+   1. **Searches** for a **GameObject** called “MyCube”, among all possible objects in the Scene
 
-* **Find()** does the following:
-
-    1. **Searches** for a **GameObject** called “MyCube”, among all possible objects in the Scene
-
-    2. **Selects** and returns the component, among all possible components in the **selected gameObject**, whose type is **UnityMyCube** (Note that we added **UnityMyCube** as a component to **MyCube** in step 1). The returned **component** is now able to **interact** with the **position of MyCube**
+   2. **Selects** and returns the component, among all possible components in the **selected gameObject**, whose type is **UnityMyCube** (Note that we added **UnityMyCube** as a component to **MyCube** in step 1). The returned **component** is now able to **interact** with the **position of MyCube**
 
 
 Now we will show you how to write a simple line to manipulate the Position of MyCube with Casanova.
@@ -97,6 +101,16 @@ In case we’re using **prefabs**, we need to add to add a **static method** tha
 ![Static Instantiate method](http://home.deds.nl/~skypooh/img/UnityMyCubeInstantiate.PNG)
 
 * **Instantiate()** does the following:
+
+```C#
+  public static UnityMyCube Instantiate()
+  {
+    var _object = GameObject.Instantiate(Resources.Load("MyCube"), 
+      Random.insideUnitSphere, Quaternion.identity) as GameObject;
+
+    return _object.GetComponent<UnityCube>();
+  }
+```
 
     1. **Creates** a **GameObject** called “MyCube” by **loading** the _prefab_ from the folder called “**Resources**”
 
