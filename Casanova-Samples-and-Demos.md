@@ -1,5 +1,7 @@
 ***
-/ ***[Home](https://github.com/vs-team/casanova-mk2/wiki/Home)***
+| ***[Home](https://github.com/vs-team/casanova-mk2/wiki/Home)*** | 
+***[Workshop-Materials](https://github.com/vs-team/casanova-mk2/wiki/Workshop)*** | 
+***[Casanova Proxy](https://github.com/vs-team/casanova-mk2/wiki/Casanova Proxy)*** 
 ***
 
 # **INTRODUCTION**
