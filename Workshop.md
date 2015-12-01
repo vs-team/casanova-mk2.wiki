@@ -9,10 +9,10 @@ Here we will find everything needed to follow the Casanova Workshop.
 ## Links:
 
 The following is a PDF file which can be used to follow this workshop:  
-[PDF](http://med.hro.nl/abbam/Workshop/Workshop%209%20November%20Tilburg.pdf)
+[PDF](http://med.hro.nl/abbam/Workshop/Workshop%20GAME_ON.pdf)
 
 The powerpoint slides can be found here:  
-[PPT-Slides](http://med.hro.nl/abbam/Workshop/Workshop%209%20November%20Tilburg.pptx)
+[PPT-Slides](http://med.hro.nl/abbam/Workshop/Workshop%20GAME_ON.pptx)
 
 The materials which are used for this workshop can be downloaded here:  
 [Casanova binaries and template](http://med.hro.nl/abbam/Workshop/Casanova%20template%20and%20binaries.zip)
