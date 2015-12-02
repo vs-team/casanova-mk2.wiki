@@ -5,10 +5,10 @@
 
 ***
 # Casanova Workshop
-Here we will find everything needed to follow the Casanova Workshop.
+Here you will find everything needed to follow the Casanova Workshop.
 ## Links:
 
-In the following you can download the slides for the workshop:  
+In the following link you can download the slides for the workshop:  
 [PDF](http://med.hro.nl/abbam/Workshop/Workshop%20GAME_ON.pdf)
 
 A powerpoint version is available here:  
