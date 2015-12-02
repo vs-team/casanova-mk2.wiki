@@ -26,7 +26,7 @@ The following can be installed in order to work with Casanova and this is also a
 * **_Optional*_** Microsoft Visual Studio
 
 ## Step 1 - Installing Unity:
-Use the following link [Unity](https://unity3d.com/get-unity/download/archive) to download the latest Unity editor. However, we recommend Unity 5.2.0f3, here is the [link](http://download.unity3d.com/download_unity/e7947df39b5c/Windows32EditorInstaller/UnitySetup32-5.2.0f3.exe).
+Use the following link [Unity](https://unity3d.com/get-unity/download/archive) to download the latest Unity editor. However, we recommend Unity 5.2.0f3; here is the [link](http://download.unity3d.com/download_unity/e7947df39b5c/Windows32EditorInstaller/UnitySetup32-5.2.0f3.exe).
 
 
 ![Unity Download Assistant](http://home.deds.nl/~skypooh/img/UnityInstaller2.PNG)
