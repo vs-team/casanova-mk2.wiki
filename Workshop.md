@@ -8,13 +8,13 @@
 Here we will find everything needed to follow the Casanova Workshop.
 ## Links:
 
-The following is a PDF file which can be used to follow this workshop:  
+In the following you can download the PDF used in the workshop:  
 [PDF](http://med.hro.nl/abbam/Workshop/Workshop%20GAME_ON.pdf)
 
-The powerpoint slides can be found here:  
+A powerpoint version is available here:  
 [PPT-Slides](http://med.hro.nl/abbam/Workshop/Workshop%20GAME_ON.pptx)
 
-The materials which are used for this workshop can be downloaded here:  
+Use the following link to download the Casanova template required for the workshop:  
 [Casanova binaries and template](http://med.hro.nl/abbam/Workshop/Casanova%20template%20and%20binaries.zip)
 
 
