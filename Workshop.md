@@ -8,7 +8,7 @@
 Here we will find everything needed to follow the Casanova Workshop.
 ## Links:
 
-In the following you can download the PDF used in the workshop:  
+In the following you can download the slides for the workshop:  
 [PDF](http://med.hro.nl/abbam/Workshop/Workshop%20GAME_ON.pdf)
 
 A powerpoint version is available here:  
@@ -20,7 +20,7 @@ Use the following link to download the Casanova template required for the worksh
 
 
 # REQUIREMENTS
-The following can be installed in order to work with Casanova and this is also a guide for a clean installation, to work with Casanova and Unity Engine.
+In order to run Casanova you need Unity (at least version 5.X) and the FSharp power pack.
 * Unity 
 * F# Tools 4.0 (FSharpBundle)
 * **_Optional*_** Microsoft Visual Studio
