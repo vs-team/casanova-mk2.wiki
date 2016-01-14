@@ -22,13 +22,13 @@ Use the following link to download the Casanova template required for the worksh
 # REQUIREMENTS
 In order to run Casanova you need Unity (at least version 5.X) and the F# Tools 4.0. Moreover, you also need a text editor (we recommend Visual Studio... Notepad++ is also enough ;)).
 
-## Step 1 - Installing Unity:
+## Step 1  - Installing Unity:
 Use the following link [Unity](https://unity3d.com/get-unity/download/archive) to download the latest Unity editor. However, we recommend Unity 5.2.0f3; here is the [link](http://download.unity3d.com/download_unity/e7947df39b5c/Windows32EditorInstaller/UnitySetup32-5.2.0f3.exe).
 
 
 ![Unity Download Assistant](http://home.deds.nl/~skypooh/img/UnityInstaller2.PNG)
 
-## Step 2 - Installing F# Tools 4.0 (FSharp Bundle):
+## Step 2  - Installing F# Tools 4.0 (FSharp Bundle):
 Use the following link [F# Tools 4.0](https://www.microsoft.com/en-us/download/confirmation.aspx?id=48179) to download the F# Tools 4.0.
 
 ***
