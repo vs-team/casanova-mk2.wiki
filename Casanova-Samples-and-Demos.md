@@ -33,7 +33,7 @@ Here below you will find a list of **samples and demos**. These samples have bee
 **Full Demo  -** [Asteroid Shooter 3D](https://github.com/vs-team/casanova-mk2/wiki/Asteroid-Shooter-3D)
 
 ## Casanova Proxy
-It is **important!** that you understand the way the **Casanova proxy** works before starting with the samples, [here](https://github.com/vs-team/casanova-mk2/wiki/Casanova-Proxy) you could follow a detailed explanation regarding the **Casanova proxy**.  
+It is **important !** that you understand the way the **Casanova proxy** works before starting with the samples, [here](https://github.com/vs-team/casanova-mk2/wiki/Casanova-Proxy) you could follow a detailed explanation regarding the **Casanova proxy**.  
 
 # **REQUIREMENTS**
 The **requirements** can be found [here](https://github.com/vs-team/casanova-mk2/wiki/Workshop#requirements).
